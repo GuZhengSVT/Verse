@@ -1,8 +1,8 @@
 # 诗笺 · 0.2.0 公开诗包
 
-[下载合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/Verse-0.2.0-packs.zip) 后解压，进入「我的 → 诗包管理 → 导入诗包」多选 `.poepack`。也可以点下面的文件名，在 GitHub 文件页选择 Download raw file。每包独立，补编不含核心包已选的作品。相同标识的版本会请求替换，核对内容后再确认。
+[下载合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/Verse-0.2.0-packs.zip) · [SHA256SUMS](SHA256SUMS)
 
-38 包包含 21,443 篇原诗，其中中文 19,000 篇。另有 338 篇简体中文 AI 试译，未经人工逐句审校。适用范围和出处以各包清单、逐篇链接与署名为准。
+38 个诗包 · 21,443 篇原诗 · 338 篇中文 AI 试译
 
 | 诗包 | 原文语种 | 原诗 | 中译 | 数据许可或核对范围 |
 | --- | --- | ---: | ---: | --- |
@@ -45,9 +45,4 @@
 | [波德莱尔 · Les Fleurs du mal](fr-verse.poepack) | fr | 121 | 0 | PD-CN-US-ONLY |
 | [海涅 · 歌集选诗](de-lyrik.poepack) | de | 37 | 0 | PD-CN-US-ONLY |
 
-## 选本来源
-
-- 中文核心和 19 个唐宋选本使用 [chinese-poetry 2.0.1](https://www.npmjs.com/package/chinese-poetry/v/2.0.1) 的整理数据，包内保留 [MIT 许可与署名](https://github.com/chinese-poetry/chinese-poetry/blob/master/LICENSE)。选编时转简、分行、去重并补充标签。中文核心只取该来源，不含另本《古诗十九首》、经其他来源补写的《乌栖曲》及第三方译本。
-- 13 个选本使用维基文库或维基语录的转录。每篇附固定修订链接，可从页面历史查看贡献者。各包清单列出改动，整理文本和附带试译按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 共享。徐志摩选前两部诗集中的 30 首。德语经典选保留 40 首维基文库来源作品。
-- 5 个选本取自早期刊行的英、法、西、德语原诗，仅保留原文和整理信息。书目链接、版本和署名见各包。[Project Gutenberg 使用说明](https://www.gutenberg.org/policy/permission.html)和[中国著作权法](https://www.ncac.gov.cn/xxfb/flfg/flfg_532/202103/t20210309_50530.html)供核对。`PD-CN-US-ONLY` 表示此次公版判断限中国和美国，其他地区请另行核对。
-- [来源核对记录](reviews.json)由 Codex 根据本次发布指令、底本和许可整理，按每包建包输入的摘要记录范围，未经独立人工版权审查。各包许可不适用于应用源码或其他包。文件校验见 [SHA256SUMS](SHA256SUMS)。
+各包的出处和署名见包内清单。[MIT](https://github.com/chinese-poetry/chinese-poetry/blob/master/LICENSE) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · [核对记录](reviews.json)
