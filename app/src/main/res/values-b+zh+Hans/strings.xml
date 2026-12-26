@@ -1,0 +1,446 @@
+<resources>
+    <string name="app_name">诗笺</string>
+
+    <!-- 导航 -->
+    <string name="tab_today">今日</string>
+    <string name="tab_library">诗库</string>
+    <string name="tab_collections">诗单</string>
+    <string name="tab_profile">我的</string>
+    <string name="tab_search">搜索</string>
+
+    <!-- 通用操作 -->
+    <string name="back">返回</string>
+    <string name="close">关闭</string>
+    <string name="cancel">取消</string>
+    <string name="clear">清空</string>
+    <string name="delete">删除</string>
+    <string name="save">保存</string>
+    <string name="create">新建</string>
+    <string name="load_more">加载更多</string>
+    <string name="read_full">阅读全诗</string>
+    <string name="browse_library">浏览诗库</string>
+
+    <!-- 今日与抽卡 -->
+    <string name="daily_poem">每日一诗</string>
+    <string name="continue_reading">继续阅读</string>
+    <string name="deck_title">随机抽卡台</string>
+    <string name="deck_subtitle">轻滑卡片，从 %1$s中偶遇一首好诗</string>
+    <string name="deck_hint">向左、向右或上滑切换下一首</string>
+    <string name="deck_empty_body">当前语种筛选下暂无诗歌。</string>
+    <string name="next_card">下一张</string>
+    <string name="previous_card">上一张</string>
+
+    <!-- 诗库与分面 -->
+    <string name="all">全部诗歌</string>
+    <string name="all_short">全部</string>
+    <string name="filtered_poems">筛选结果</string>
+    <string name="any_option">不限</string>
+    <string name="clear_filters">清除筛选</string>
+    <string name="facet_era">时代</string>
+    <string name="facet_form">体裁</string>
+    <string name="facet_theme">主题</string>
+    <string name="facet_anthology">选集</string>
+    <string name="facet_length">篇幅</string>
+    <string name="facet_pack">诗包</string>
+    <string name="none">没有找到符合条件的诗歌</string>
+    <string name="none_filter_body">尝试清除部分筛选条件以查看更多作品。</string>
+
+    <!-- 搜索 -->
+    <string name="search">搜索诗题、诗人、诗句或译文</string>
+    <string name="recent_searches">最近搜索</string>
+    <string name="search_matches">匹配结果 · %1$s</string>
+    <string name="search_tip">离线检索支持繁简互通、1–2 字短词、英文词干归一、诗人译名别名及预置译文。</string>
+    <string name="search_empty_body">换一个关键词、诗人名，或取消搜索筛选试试。</string>
+
+    <!-- 阅读器与主题 -->
+    <string name="favorite">加入收藏</string>
+    <string name="unfavorite">取消收藏</string>
+    <string name="saved">已收藏</string>
+    <string name="notes">注释</string>
+    <string name="source">来源</string>
+    <string name="next_translation">切换译本 · %1$d / %2$d</string>
+    <string name="translation_heading">译文</string>
+    <string name="translation_layout">译文显示</string>
+    <string name="translation_below">上下对照</string>
+    <string name="translation_interlinear">逐句对照</string>
+    <string name="translation_hidden">隐藏</string>
+    <string name="line_guide">行聚焦模式</string>
+    <string name="line_guide_sub">柔暗化其余诗句，逐句细读</string>
+    <string name="previous_line">上一句</string>
+    <string name="next_line">下一句</string>
+    <string name="themes_and_settings">主题与排版</string>
+    <string name="reading_themes">阅读主题</string>
+    <string name="theme_cinnabar">朱砂</string>
+    <string name="theme_pine">松青</string>
+    <string name="theme_sky">霁蓝</string>
+    <string name="theme_iris">藤紫</string>
+    <string name="theme_rose">蔷薇</string>
+    <string name="theme_amber">琥珀</string>
+    <string name="theme_follow">随应用</string>
+    <string name="app_palette">主题配色</string>
+    <string name="palette_hint">应用和桌面小组件共用配色。精读时可在「阅读主题」中选择「随应用」。</string>
+    <string name="theme_original">原色</string>
+    <string name="theme_quiet">静谧</string>
+    <string name="theme_paper">纸感</string>
+    <string name="theme_bold">醒目</string>
+    <string name="theme_calm">舒缓</string>
+    <string name="theme_focus">专注</string>
+    <string name="font_smaller">缩小字号</string>
+    <string name="font_larger">增大字号</string>
+    <string name="layout_tuning">版面微调</string>
+    <string name="line_spacing">行距</string>
+    <string name="letter_spacing">字距</string>
+    <string name="page_margins">页边距</string>
+    <string name="spacing_compact">紧凑</string>
+    <string name="spacing_standard">标准</string>
+    <string name="spacing_relaxed">疏朗</string>
+    <string name="spacing_default">默认</string>
+    <string name="spacing_subtle">微疏</string>
+    <string name="spacing_wide">宽舒</string>
+    <string name="margin_narrow">较窄</string>
+    <string name="margin_medium">适中</string>
+    <string name="margin_wide">留白</string>
+    <string name="reset_theme">重置主题</string>
+
+    <!-- 诗单与收藏 -->
+    <string name="favorites">我的收藏</string>
+    <string name="segment_favorites">收藏</string>
+    <string name="segment_excerpts">摘录</string>
+    <string name="segment_anthologies">诗单</string>
+    <string name="saved_count">整诗收藏 · %1$s</string>
+    <string name="empty_favorites_title">尚未收藏诗歌</string>
+    <string name="empty_favorites">阅读时轻点爱心即可收藏。无需登录，所有收藏均保存在本机。</string>
+    <string name="detached_favorites">暂不可读</string>
+    <string name="detached_favorites_footer">这些收藏所属的诗包已被停用或卸载，重新启用或导入后即可恢复阅读。</string>
+    <string name="collections_local_footer">收藏按作品内容指纹本地保存，诗包更新或替换不会丢失。</string>
+
+    <!-- 诗句摘录与自制诗单 -->
+    <string name="excerpt_action">摘录与随感</string>
+    <string name="excerpt_sheet_title">保存诗句摘录</string>
+    <string name="excerpt_sheet_hint">点选需要摘录或制卡的诗句。</string>
+    <string name="excerpt_note_label">个人随感（可选）</string>
+    <string name="excerpt_note_placeholder">记下此刻的感受或注释…</string>
+    <string name="excerpt_make_card">制作诗卡</string>
+    <string name="excerpt_save">保存摘录</string>
+    <string name="excerpt_saved">已保存摘录</string>
+    <string name="excerpt_updated">随感已更新</string>
+    <string name="edit_note">编辑随感</string>
+    <string name="empty_excerpts_title">暂无诗句摘录</string>
+    <string name="empty_excerpts_body">阅读时点击底栏引号按钮，即可将心仪诗句与随感保存在本机。</string>
+    <string name="excerpts_count">诗句摘录 · %1$s</string>
+    <string name="excerpts_footer">点击右上角分享图标可将全部摘录导出为标准 Markdown（适配 Obsidian、Notion、flomo）。</string>
+
+    <string name="add_to_anthology">加入自制诗单</string>
+    <string name="new_anthology">新建诗单</string>
+    <string name="edit_anthology">编辑诗单</string>
+    <string name="anthology_name_label">诗单名称</string>
+    <string name="anthology_desc_label">序言或说明（可选）</string>
+    <string name="anthology_cover_label">封面色调</string>
+    <string name="create_and_add">新建并加入</string>
+    <string name="anthology_created">诗单已新建</string>
+    <string name="anthology_updated">诗单已更新</string>
+    <string name="added_to_anthology">已加入诗单</string>
+    <string name="empty_anthologies_title">尚未创建诗单</string>
+    <string name="empty_anthologies_body">像策展诗集一样整理心仪作品，支持莫兰迪色系封面、排序与 Markdown 导出。</string>
+    <string name="anthologies_count">自制诗单 · %1$s</string>
+    <string name="anthology_empty_title">诗单还是空的</string>
+    <string name="anthology_empty_body">在诗歌阅读页点击右上角书签加号，即可把作品收入此诗单。</string>
+    <string name="anthology_poems_header">收录作品</string>
+    <string name="move_up">上移</string>
+    <string name="move_down">下移</string>
+    <string name="remove_from_anthology">移出诗单</string>
+    <string name="delete_anthology">删除诗单</string>
+    <string name="delete_anthology_title">删除《%1$s》？</string>
+    <string name="delete_anthology_body">仅删除该诗单分组，不会移除诗库中的作品或整诗收藏。</string>
+    <string name="export_markdown">导出 Markdown</string>
+    <string name="cover_paper">宣纸</string>
+    <string name="cover_sage">青黛</string>
+    <string name="cover_clay">陶土</string>
+    <string name="cover_mist">烟岚</string>
+    <string name="cover_ink">深墨</string>
+
+    <!-- 分享卡片工坊 -->
+    <string name="share_card_title">诗卡工坊</string>
+    <string name="card_layout">版式</string>
+    <string name="card_ratio">画幅</string>
+    <string name="card_metadata">署名与信息</string>
+    <string name="card_template_paper">经典宣纸</string>
+    <string name="card_template_editorial">苹果画报</string>
+    <string name="card_template_vertical">古籍竖排</string>
+    <string name="card_template_bilingual">双语对照</string>
+    <string name="card_template_obsidian">深墨暗夜</string>
+    <string name="card_ratio_3_4">3:4</string>
+    <string name="card_ratio_1_1">1:1</string>
+    <string name="card_ratio_4_5">4:5</string>
+    <string name="card_ratio_16_9">16:9</string>
+    <string name="card_ratio_auto">自适应</string>
+    <string name="card_meta_title">诗题</string>
+    <string name="card_meta_author">诗人</string>
+    <string name="card_meta_translator">译者</string>
+    <string name="card_meta_date">日期</string>
+    <string name="card_meta_watermark">微水印</string>
+    <string name="card_save_png">保存无损 PNG</string>
+    <string name="card_share">分享诗卡</string>
+    <string name="card_saved">已保存无损 PNG 至相册 Pictures/Verse</string>
+    <string name="card_export_failed">暂时无法导出，请重试。</string>
+
+    <!-- 诗包与空状态 -->
+    <string name="reading_settings">阅读与诗库</string>
+    <string name="pack_totals">%1$d 个诗包 · %2$d 首</string>
+    <string name="select_packs">选择</string>
+    <string name="select_all_packs">全选</string>
+    <string name="deselect_all_packs">取消全选</string>
+    <string name="remove_packs">卸载所选（%1$d）</string>
+    <string name="uninstall_many_title">卸载选中的 %1$d 个诗包？</string>
+    <string name="multi_pack_hint">在文件选择器中长按文件，可一次选择多个诗包。</string>
+    <string name="batch_progress">正在导入第 %1$d 个，共 %2$d 个</string>
+    <string name="batch_summary">成功 %1$d 个，跳过 %2$d 个，失败 %3$d 个。</string>
+    <string name="batch_result">导入结果</string>
+    <string name="skip_pack">跳过此包</string>
+    <string name="manage">诗包管理</string>
+    <string name="add_pack">导入诗包</string>
+    <string name="pack_format_hint">选择 .poepack 或诗笺 .sqlite 诗包</string>
+    <string name="packs_footer">应用不内置诗库。点击任意诗包可查看出处信息或卸载。</string>
+    <string name="pack_details">诗包详情</string>
+    <string name="pack_id">标识</string>
+    <string name="pack_version">版本</string>
+    <string name="pack_count">收录</string>
+    <string name="pack_languages">语种</string>
+    <string name="pack_license">许可协议</string>
+    <string name="pack_attribution">署名与说明</string>
+    <string name="empty_title">从第一本诗集开始</string>
+    <string name="empty_body">选择 .poepack 或诗笺 .sqlite 诗包即可阅读。诗歌与收藏都私密地保存在这台设备上。</string>
+    <string name="disabled_title">诗包已全部停用</string>
+    <string name="disabled">在「我的」中启用至少一个诗包后即可阅读与搜索。</string>
+    <string name="enable_pack">启用%1$s</string>
+    <string name="uninstall">卸载诗包</string>
+    <string name="uninstall_title">卸载《%1$s》？</string>
+    <string name="uninstall_body">将移除包中的诗歌和译文。收藏会保留，重新导入后可继续阅读。</string>
+    <string name="replace">替换</string>
+    <string name="replace_title">替换《%1$s》？</string>
+    <string name="replace_body">诗包 %1$s 已安装。确认用 %3$s 版替换 %2$s 版？请先确认来源可信。</string>
+    <string name="checking">正在校验诗包…</string>
+    <string name="progress">正在导入 · %1$s · %2$s</string>
+    <string name="imported">诗包已导入</string>
+    <string name="invalid_pack">无法导入。请选择第 1 版 .poepack 或诗笺专用 .sqlite 诗包。</string>
+    <string name="cannot_read">无法读取文件，请检查访问权限与剩余空间。</string>
+    <string name="library_error">无法读写诗库，请检查剩余空间后重试。</string>
+    <string name="unavailable">该作品已不可用</string>
+
+    <!-- 外观、语言与字体 -->
+    <string name="settings_display">外观与排版</string>
+    <string name="appearance">界面外观</string>
+    <string name="appearance_system">跟随系统</string>
+    <string name="appearance_light">浅色</string>
+    <string name="appearance_dark">深色</string>
+    <string name="app_language">应用语言</string>
+    <string name="language_footer">界面语言与所读诗歌语种相互独立。</string>
+    <string name="lang_other">其他</string>
+    <string name="poem_language_code">语言标签（如 es、fr、ja、pt-BR）</string>
+    <string name="lang_zh">中文</string>
+    <string name="lang_zh_hans">简体中文</string>
+    <string name="lang_zh_hant">繁体中文</string>
+    <string name="lang_en">English</string>
+    <string name="reduce_transparency">降低透明度</string>
+    <string name="reduce_transparency_sub">将悬浮玻璃模糊替换为半透明纯色底</string>
+    <string name="blur_unavailable_note">实时背景模糊需要 Android 12 及以上系统，当前设备自动使用纯色降级。</string>
+
+    <string name="font_workshop">字体工坊</string>
+    <string name="font_system_default">系统衬线</string>
+    <string name="font_preview_label">双语实时预览</string>
+    <string name="font_chinese_section">中文</string>
+    <string name="font_english_section">西文</string>
+    <string name="font_files_section">已导入字体文件</string>
+    <string name="import_font">导入本地字体 (.ttf / .otf)</string>
+    <string name="font_import_hint">可多选导入本机的 TTF 或 OTF 字体文件。</string>
+    <string name="font_workshop_footer">导入的字体仅保存在本机，删除不会影响原文件。</string>
+    <string name="font_imported">字体已导入</string>
+    <string name="font_bad_type">请选择 .ttf 或 .otf 格式的字体文件。</string>
+    <string name="font_too_large">字体文件超过 40 MB 上限。</string>
+    <string name="font_invalid">无法解析该字体文件。</string>
+    <string name="delete_font">删除字体</string>
+    <string name="delete_font_title">删除「%1$s」？</string>
+    <string name="delete_font_body">使用该字体的语种将恢复为系统衬线体。</string>
+
+    <!-- 关于 -->
+    <string name="about">关于诗笺</string>
+    <string name="local_first_title">纯端侧与隐私</string>
+    <string name="local_first_body">无需账号、无统计追踪、无中心服务器。仅在你主动发起 BYOK 翻译或 WebDAV 同步时直连第三方端点。</string>
+    <string name="version_and_licenses">版本与开源许可</string>
+    <string name="about_summary">诗笺 %1$s · 本地优先的多语种诗歌阅读器。</string>
+    <string name="unicode_license_title">Unicode 繁简映射许可说明</string>
+
+    <!-- 划词语境释义与 BYOK 翻译 -->
+    <string name="context_explain_title">语境释义</string>
+    <string name="context_phrase_label">当前词句</string>
+    <string name="offline_notes_section">诗包离线注释</string>
+    <string name="offline_notes_general">本诗附带注释：</string>
+    <string name="offline_notes_empty">当前诗包中未匹配到该词句的离线注释。</string>
+    <string name="ai_explain_section">AI 语境与典故赏析（BYOK）</string>
+    <string name="ai_explain_unconfigured">在设置中配置 OpenAI 兼容模型后，可在此流式查看字面本义、典故修辞与简要赏析。</string>
+    <string name="ai_streaming">正在流式生成释义…</string>
+    <string name="ai_explain_now">AI 语境释义</string>
+    <string name="ai_explain_again">重新释义</string>
+    <string name="save_as_excerpt">存为摘录</string>
+
+    <string name="translation_sheet_title">译文与翻译</string>
+    <string name="available_translations">可用译本</string>
+    <string name="preset_translation">诗包预置译文</string>
+    <string name="offline_preset_badge">随诗包预置 · 离线</string>
+    <string name="cached_offline_badge">已本地缓存</string>
+    <string name="cached_other_config">其他翻译设置 · 已缓存</string>
+    <string name="use_cached_translation">阅读本地译文</string>
+    <string name="translation_history">历史译文</string>
+    <string name="translation_history_detail">这些译文对应另一版本底本。点按可展开阅读，不与当前原文逐行对照。</string>
+    <string name="byok_translate_section">使用自有引擎翻译（BYOK）</string>
+    <string name="settings_action">配置</string>
+    <string name="translating_live">正在流式翻译…</string>
+    <string name="translate_now">立即翻译并缓存</string>
+    <string name="byok_provider_unconfigured">在设置中配置自有 API 密钥后，可由本机直连翻译并永久缓存至本地数据库。</string>
+    <string name="configure_translation_engines">配置翻译引擎与密钥</string>
+    <string name="translation_saved">译文已保存至离线缓存</string>
+    <string name="translation_failed">翻译请求失败，请检查网络与密钥配置。</string>
+
+    <string name="settings_services">翻译与同步</string>
+    <string name="translation_settings_title">翻译引擎与 AI（BYOK）</string>
+    <string name="active_provider_header">当前引擎</string>
+    <string name="provider_openai">OpenAI 兼容大模型</string>
+    <string name="provider_azure">Azure 翻译</string>
+    <string name="provider_google">Google 翻译</string>
+    <string name="provider_deepl">DeepL API</string>
+    <string name="provider_youdao">有道智云</string>
+    <string name="provider_libretranslate">LibreTranslate</string>
+    <string name="guide_openai">支持兼容 OpenAI 的流式诗译与语境释义。远程服务请用 HTTPS。仅本机 localhost 或 127.0.0.1 可用免密 HTTP。</string>
+    <string name="guide_azure">个人首推：Azure F0 免费层每月 200 万字符（约 3,300 首十四行诗），触顶停用不扣费，请以 Azure 控制台实时资费为准。</string>
+    <string name="guide_google">Google Cloud Translation v2 每月含 50 万字符免费额度（约 830 首十四行诗），请以控制台实时计费为准。</string>
+    <string name="guide_deepl">以 :fx 结尾的密钥将自动连接 api-free.deepl.com，请以 DeepL 控制台最新 Developer / Growth 方案为准。</string>
+    <string name="guide_youdao">直连有道智云翻译 API（按天凌晨结算），建议在有道控制台开启 10 元余额预警。</string>
+    <string name="guide_libretranslate">连接你自建或开源社区的 LibreTranslate 实例，零云端费用。</string>
+
+    <string name="openai_base_url">接口地址 Base URL</string>
+    <string name="openai_model">模型名称 Model</string>
+    <string name="api_key_label">API Key</string>
+    <string name="azure_key_label">Azure 订阅密钥</string>
+    <string name="azure_region_label">Azure 区域（可选）</string>
+    <string name="google_key_label">Google Cloud API Key</string>
+    <string name="deepl_key_label">DeepL Auth Key</string>
+    <string name="youdao_app_key">有道应用 ID（AppKey）</string>
+    <string name="youdao_app_secret">有道应用密钥（AppSecret）</string>
+    <string name="libre_endpoint_label">LibreTranslate 服务地址</string>
+    <string name="libre_key_optional">API Key（可选）</string>
+    <string name="secret_saved_placeholder">已通过 Android Keystore 加密保存</string>
+    <string name="secret_enter_placeholder">输入密钥或口令</string>
+    <string name="secret_saved_badge">已加密存盘</string>
+    <string name="secret_not_set_badge">未配置</string>
+    <string name="secret_destination_required">请先填写 HTTPS 地址和所需账号。地址中不能包含登录信息、查询参数或片段。免密本机服务可跳过。</string>
+    <string name="secret_rebind">旧凭证与当前设置不匹配，已停用。请核对地址和账号后重新输入。保存会替换旧凭证。</string>
+    <string name="secret_write_failed">无法更新加密凭证，请重试。</string>
+    <string name="save_key">保存密钥</string>
+    <string name="clear_key">清除</string>
+    <string name="key_saved">密钥已加密保存</string>
+    <string name="key_cleared">密钥已移除</string>
+    <string name="all_keys_cleared">已清空全部加密凭证</string>
+
+    <string name="translation_defaults_header">默认偏好</string>
+    <string name="default_target_lang">默认目标语种</string>
+    <string name="target_auto">自动</string>
+    <string name="default_prompt_style">默认诗译风格</string>
+    <string name="style_literal">忠实直译</string>
+    <string name="style_poetic">韵律诗译</string>
+    <string name="style_vernacular">白话疏解</string>
+    <string name="poetry_prompts_header">可编辑诗歌系统提示词</string>
+    <string name="reset_prompts">恢复默认提示词</string>
+    <string name="security_vault_header">凭证安全</string>
+    <string name="security_vault_footer">所有 API 密钥与 WebDAV 密码均经硬件级 Android Keystore 的 AES-256-GCM 加密后落盘，请求由设备直连你所选服务商。</string>
+    <string name="clear_all_keys">清空全部已存凭证</string>
+    <string name="clear_all_keys_body">将清除本机保存的所有翻译 API 密钥与 WebDAV 密码。</string>
+
+    <!-- WebDAV 同步与本地快照备份 -->
+    <string name="sync_backup_title">同步与备份</string>
+    <string name="webdav_configured_short">已配置 WebDAV</string>
+    <string name="local_only_short">仅本机</string>
+    <string name="webdav_section">WebDAV 去中心化同步</string>
+    <string name="webdav_intro">通过 HTTPS 合并收藏、摘录和诗单。服务器能读取 JSON 快照，请使用可信的 WebDAV 账户。诗包和密钥仅存本机。</string>
+    <string name="webdav_server_url">WebDAV 服务器地址</string>
+    <string name="webdav_username">账号</string>
+    <string name="webdav_password">应用专用密码</string>
+    <string name="webdav_remote_path">远端目录</string>
+    <string name="webdav_last_sync">上次同步：%1$s</string>
+    <string name="webdav_syncing">正在双向合并个人资产…</string>
+    <string name="webdav_test">测试连接</string>
+    <string name="webdav_sync_now">立即同步</string>
+    <string name="webdav_test_ok">连接验证成功</string>
+    <string name="webdav_sync_done">个人资产已完成同步</string>
+    <string name="webdav_sync_summary">已合并 %1$s · %2$s · %3$s</string>
+    <string name="webdav_failed">WebDAV 同步失败，请检查地址、密码与网络。</string>
+    <string name="local_backup_section">离线快照备份</string>
+    <string name="local_backup_footer">完全断网也可将收藏、摘录与自制诗单导出为 JSON 快照，或导入合并历史备份。</string>
+    <string name="export_local_backup">导出个人资产快照（.json）</string>
+    <string name="export_local_backup_sub">将收藏、摘录与自制诗单保存至本机文件</string>
+    <string name="import_local_backup">导入并合并快照（.json）</string>
+    <string name="import_local_backup_sub">按时间戳与删除墓碑智能合并，不覆盖新改动</string>
+    <string name="backup_exported">个人备份已导出</string>
+    <string name="backup_restored">个人备份已合并</string>
+    <string name="backup_invalid">无法解析备份文件，请选择有效的诗笺 JSON 快照。</string>
+
+    <!-- 私人诗包速建与诗单导出 -->
+    <string name="create_private_pack">粘贴文本速建私有诗包</string>
+    <string name="create_private_pack_sub">将个人诗稿或摘抄直接打包为本地 .poepack</string>
+    <string name="quick_pack_hint">多首诗可用单独一行 --- 分隔；每段首行为诗题，次行可选填「作者：姓名」或「Author: Name」。</string>
+    <string name="quick_pack_name">诗包名称</string>
+    <string name="quick_pack_author">默认作者</string>
+    <string name="quick_pack_body_label">诗歌正文</string>
+    <string name="quick_pack_body_placeholder">夜雨\n作者：自撰\n\n小巷灯火微微晃……</string>
+    <string name="quick_pack_build_import">生成并导入诗包</string>
+    <string name="private_pack_created">私有诗包已生成并导入</string>
+    <string name="export_poepack">打包分享诗单（.poepack）</string>
+
+    <!-- 桌面小组件 -->
+    <string name="widget_quote_label">诗笺 · 每日金句（2×2）</string>
+    <string name="widget_quote_desc">从本地诗库精选今日诗句，轻点直达精读。</string>
+    <string name="widget_poem_label">诗笺 · 每日短诗（4×2）</string>
+    <string name="widget_poem_desc">在桌面静读今日一诗。</string>
+    <string name="widget_preview_body">明月松间照，\n清泉石上流。</string>
+    <string name="widget_preview_author">—  王维</string>
+    <string name="widget_empty_body">在诗笺中导入诗包后即可展示每日一诗。</string>
+
+    <!-- 复数 -->
+    <plurals name="poems">
+        <item quantity="other">%1$d 首诗</item>
+    </plurals>
+    <plurals name="translations">
+        <item quantity="other">%1$d 篇译文</item>
+    </plurals>
+    <plurals name="lines">
+        <item quantity="other">%1$d 行</item>
+    </plurals>
+    <plurals name="fonts">
+        <item quantity="other">%1$d 套字体</item>
+    </plurals>
+    <plurals name="facet_max_lines_value">
+        <item quantity="other">不超过 %1$d 行</item>
+    </plurals>
+    <plurals name="favorites_count">
+        <item quantity="other">%1$d 首收藏</item>
+    </plurals>
+    <plurals name="excerpts">
+        <item quantity="other">%1$d 条摘录</item>
+    </plurals>
+    <plurals name="anthologies">
+        <item quantity="other">%1$d 个诗单</item>
+    </plurals>
+    <string name="ink_display">墨水屏模式 · 白底黑字，减少动效。精读时轻点左右两侧翻页，轻点中央显隐工具栏。</string>
+    <string name="ink_mode">墨水屏模式</string>
+    <string name="reading_type">阅读排版</string>
+    <string name="text_size">正文字号</string>
+    <string name="text_weight">正文字重</string>
+    <string name="weight_theme">随主题</string>
+    <string name="weight_regular">常规</string>
+    <string name="weight_medium">中等</string>
+    <string name="weight_bold">粗体</string>
+    <string name="text_alignment">对齐方式</string>
+    <string name="align_auto">自动</string>
+    <string name="align_start">左对齐</string>
+    <string name="align_center">居中</string>
+    <string name="font_manage">字体管理</string>
+</resources>

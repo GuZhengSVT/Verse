@@ -1,0 +1,10 @@
+{
+  "pack_id": "org.verse.demo",
+  "name": "渡口与小站 · Verse Demo",
+  "schema_version": 1,
+  "content_version": "1.0.0",
+  "languages": ["zh-Hans", "en"],
+  "license": "Private",
+  "jurisdiction_tier": "USER-PRIVATE",
+  "attribution": "诗笺开发用原创样例，含演示译文。仅供本地测试。"
+}

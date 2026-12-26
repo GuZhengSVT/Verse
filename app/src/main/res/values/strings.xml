@@ -1,0 +1,454 @@
+<resources>
+    <string name="app_name">Verse</string>
+
+    <!-- Navigation -->
+    <string name="tab_today">Today</string>
+    <string name="tab_library">Library</string>
+    <string name="tab_collections">Collections</string>
+    <string name="tab_profile">Profile</string>
+    <string name="tab_search">Search</string>
+
+    <!-- Common Actions -->
+    <string name="back">Back</string>
+    <string name="close">Close</string>
+    <string name="cancel">Cancel</string>
+    <string name="clear">Clear</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="create">Create</string>
+    <string name="load_more">Load More</string>
+    <string name="read_full">Read</string>
+    <string name="browse_library">Browse Library</string>
+
+    <!-- Today & Deck -->
+    <string name="daily_poem">Poem of the Day</string>
+    <string name="continue_reading">Continue Reading</string>
+    <string name="deck_title">Serendipity Deck</string>
+    <string name="deck_subtitle">Swipe through cards across %1$s</string>
+    <string name="deck_hint">Swipe left, right, or up for next</string>
+    <string name="deck_empty_body">No poems match this language filter.</string>
+    <string name="next_card">Next Card</string>
+    <string name="previous_card">Previous Card</string>
+
+    <!-- Library & Facets -->
+    <string name="all">All Poems</string>
+    <string name="all_short">All</string>
+    <string name="filtered_poems">Filtered Poems</string>
+    <string name="any_option">Any</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="facet_era">Era</string>
+    <string name="facet_form">Form</string>
+    <string name="facet_theme">Theme</string>
+    <string name="facet_anthology">Anthology</string>
+    <string name="facet_length">Length</string>
+    <string name="facet_pack">Pack</string>
+    <string name="none">No matching poems</string>
+    <string name="none_filter_body">Try clearing one or more filters to see more poems.</string>
+
+    <!-- Search -->
+    <string name="search">Search titles, poets, lines, or translations</string>
+    <string name="recent_searches">Recent Searches</string>
+    <string name="search_matches">Matches · %1$s</string>
+    <string name="search_tip">Offline search matches Simplified and Traditional Chinese, English word stems, poet aliases, and preset translations.</string>
+    <string name="search_empty_body">Try another keyword, poet name, or clear the search filters.</string>
+
+    <!-- Reader & Themes -->
+    <string name="favorite">Save Poem</string>
+    <string name="unfavorite">Remove Favorite</string>
+    <string name="saved">Saved</string>
+    <string name="notes">Notes</string>
+    <string name="source">Source</string>
+    <string name="next_translation">Translation %1$d / %2$d</string>
+    <string name="translation_heading">Translation</string>
+    <string name="translation_layout">Translation Display</string>
+    <string name="translation_below">Below</string>
+    <string name="translation_interlinear">Interlinear</string>
+    <string name="translation_hidden">Hidden</string>
+    <string name="line_guide">Line Guide</string>
+    <string name="line_guide_sub">Dim surrounding lines while reading line by line</string>
+    <string name="previous_line">Previous line</string>
+    <string name="next_line">Next line</string>
+    <string name="themes_and_settings">Themes &amp; Settings</string>
+    <string name="reading_themes">Reading Themes</string>
+    <string name="theme_cinnabar">Seal</string>
+    <string name="theme_pine">Pine</string>
+    <string name="theme_sky">Sky</string>
+    <string name="theme_iris">Iris</string>
+    <string name="theme_rose">Rose</string>
+    <string name="theme_amber">Amber</string>
+    <string name="theme_follow">App</string>
+    <string name="app_palette">Color palette</string>
+    <string name="palette_hint">Applies to the app and home screen widgets. To match the reader, choose App in Reading Themes.</string>
+    <string name="theme_original">Original</string>
+    <string name="theme_quiet">Quiet</string>
+    <string name="theme_paper">Paper</string>
+    <string name="theme_bold">Bold</string>
+    <string name="theme_calm">Calm</string>
+    <string name="theme_focus">Focus</string>
+    <string name="font_smaller">Decrease text size</string>
+    <string name="font_larger">Increase text size</string>
+    <string name="layout_tuning">Typography &amp; Layout</string>
+    <string name="line_spacing">Line Spacing</string>
+    <string name="letter_spacing">Letter Spacing</string>
+    <string name="page_margins">Page Margins</string>
+    <string name="spacing_compact">Compact</string>
+    <string name="spacing_standard">Standard</string>
+    <string name="spacing_relaxed">Relaxed</string>
+    <string name="spacing_default">Default</string>
+    <string name="spacing_subtle">Subtle</string>
+    <string name="spacing_wide">Wide</string>
+    <string name="margin_narrow">Narrow</string>
+    <string name="margin_medium">Medium</string>
+    <string name="margin_wide">Wide</string>
+    <string name="reset_theme">Reset Theme</string>
+
+    <!-- Collections -->
+    <string name="favorites">Favorites</string>
+    <string name="segment_favorites">Favorites</string>
+    <string name="segment_excerpts">Excerpts</string>
+    <string name="segment_anthologies">Anthologies</string>
+    <string name="saved_count">Saved Poems · %1$s</string>
+    <string name="empty_favorites_title">No Saved Poems Yet</string>
+    <string name="empty_favorites">Tap the heart while reading to keep a poem here. Saved poems stay on this device with no account required.</string>
+    <string name="detached_favorites">Temporarily Unavailable</string>
+    <string name="detached_favorites_footer">These favorites belong to disabled or uninstalled packs. Re-enable or re-import the pack to read them again.</string>
+    <string name="collections_local_footer">Favorites are stored locally by content key so they survive pack updates.</string>
+
+    <!-- Excerpts & Custom Anthologies -->
+    <string name="excerpt_action">Excerpt &amp; Note</string>
+    <string name="excerpt_sheet_title">Save Excerpt</string>
+    <string name="excerpt_sheet_hint">Tap lines to include them in this excerpt or share card.</string>
+    <string name="excerpt_note_label">Personal Note (Optional)</string>
+    <string name="excerpt_note_placeholder">Write a thought or impression…</string>
+    <string name="excerpt_make_card">Make Card</string>
+    <string name="excerpt_save">Save Excerpt</string>
+    <string name="excerpt_saved">Excerpt saved</string>
+    <string name="excerpt_updated">Note updated</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="empty_excerpts_title">No Excerpts Yet</string>
+    <string name="empty_excerpts_body">Tap the quote button while reading a poem to save favorite lines and notes locally.</string>
+    <string name="excerpts_count">Excerpts · %1$s</string>
+    <string name="excerpts_footer">Tap the top-right share icon to export all excerpts as Markdown for Obsidian, Notion, or flomo.</string>
+
+    <string name="add_to_anthology">Add to Anthology</string>
+    <string name="new_anthology">New Anthology</string>
+    <string name="edit_anthology">Edit Anthology</string>
+    <string name="anthology_name_label">Title</string>
+    <string name="anthology_desc_label">Preface or Note (Optional)</string>
+    <string name="anthology_cover_label">Cover Tone</string>
+    <string name="create_and_add">Create &amp; Add Poem</string>
+    <string name="anthology_created">Anthology created</string>
+    <string name="anthology_updated">Anthology updated</string>
+    <string name="added_to_anthology">Added to anthology</string>
+    <string name="empty_anthologies_title">No Anthologies Yet</string>
+    <string name="empty_anthologies_body">Curate your own themed anthologies with custom covers, ordering, and Markdown export.</string>
+    <string name="anthologies_count">Custom Anthologies · %1$s</string>
+    <string name="anthology_empty_title">Empty Anthology</string>
+    <string name="anthology_empty_body">Open any poem and tap the bookmark button at the top right to add it here.</string>
+    <string name="anthology_poems_header">Curated Poems</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="remove_from_anthology">Remove from anthology</string>
+    <string name="delete_anthology">Delete Anthology</string>
+    <string name="delete_anthology_title">Delete \"%1$s\"?</string>
+    <string name="delete_anthology_body">This removes the anthology grouping only. Poems in your library and favorites stay untouched.</string>
+    <string name="export_markdown">Export Markdown</string>
+    <string name="cover_paper">Rice Paper</string>
+    <string name="cover_sage">Sage</string>
+    <string name="cover_clay">Warm Clay</string>
+    <string name="cover_mist">Morning Mist</string>
+    <string name="cover_ink">Obsidian Ink</string>
+
+    <!-- Share Card Workshop -->
+    <string name="share_card_title">Share Card</string>
+    <string name="card_layout">Layout</string>
+    <string name="card_ratio">Aspect Ratio</string>
+    <string name="card_metadata">Details</string>
+    <string name="card_template_paper">Paper Classic</string>
+    <string name="card_template_editorial">Editorial</string>
+    <string name="card_template_vertical">Vertical CJK</string>
+    <string name="card_template_bilingual">Bilingual</string>
+    <string name="card_template_obsidian">Obsidian Ink</string>
+    <string name="card_ratio_3_4">3:4</string>
+    <string name="card_ratio_1_1">1:1</string>
+    <string name="card_ratio_4_5">4:5</string>
+    <string name="card_ratio_16_9">16:9</string>
+    <string name="card_ratio_auto">Auto</string>
+    <string name="card_meta_title">Title</string>
+    <string name="card_meta_author">Author</string>
+    <string name="card_meta_translator">Translator</string>
+    <string name="card_meta_date">Date</string>
+    <string name="card_meta_watermark">Watermark</string>
+    <string name="card_save_png">Save PNG</string>
+    <string name="card_share">Share</string>
+    <string name="card_saved">Saved lossless PNG to Pictures/Verse</string>
+    <string name="card_export_failed">Could not export right now.</string>
+
+    <!-- Packs & Empty States -->
+    <string name="reading_settings">Reading &amp; Library</string>
+    <string name="pack_totals">%1$d packs · %2$d poems</string>
+    <string name="select_packs">Select</string>
+    <string name="select_all_packs">Select All</string>
+    <string name="deselect_all_packs">Deselect All</string>
+    <string name="remove_packs">Remove (%1$d)</string>
+    <string name="uninstall_many_title">Remove %1$d selected packs?</string>
+    <string name="multi_pack_hint">Touch and hold a file to select multiple packs.</string>
+    <string name="batch_progress">Importing %1$d of %2$d</string>
+    <string name="batch_summary">Imported %1$d · Skipped %2$d · Failed %3$d</string>
+    <string name="batch_result">Import Results</string>
+    <string name="skip_pack">Skip This Pack</string>
+    <string name="manage">Poem Packs</string>
+    <string name="add_pack">Import Poem Pack</string>
+    <string name="pack_format_hint">Select a .poepack or Verse .sqlite file</string>
+    <string name="packs_footer">Verse ships with no bundled corpus. Tap a pack for provenance and uninstall options.</string>
+    <string name="pack_details">Pack Details</string>
+    <string name="pack_id">Identifier</string>
+    <string name="pack_version">Version</string>
+    <string name="pack_count">Poems</string>
+    <string name="pack_languages">Languages</string>
+    <string name="pack_license">License</string>
+    <string name="pack_attribution">Attribution</string>
+    <string name="empty_title">Begin with Your First Collection</string>
+    <string name="empty_body">Choose a .poepack or Verse .sqlite file to start reading. Poems and favorites stay privately on this device.</string>
+    <string name="disabled_title">All Packs Are Disabled</string>
+    <string name="disabled">Enable at least one pack in Profile to read and search.</string>
+    <string name="enable_pack">Enable %1$s</string>
+    <string name="uninstall">Uninstall Pack</string>
+    <string name="uninstall_title">Uninstall \"%1$s\"?</string>
+    <string name="uninstall_body">Poems and preset translations from the selected packs will be removed. Your favorites remain and reconnect if you import it again.</string>
+    <string name="replace">Replace</string>
+    <string name="replace_title">Replace \"%1$s\"?</string>
+    <string name="replace_body">Pack %1$s is already installed. Replace version %2$s with %3$s? Only proceed if you trust this file.</string>
+    <string name="checking">Checking pack…</string>
+    <string name="progress">Importing · %1$s · %2$s</string>
+    <string name="imported">Pack imported</string>
+    <string name="invalid_pack">This file could not be imported. Choose a schema 1 .poepack or a Verse .sqlite pack.</string>
+    <string name="cannot_read">Could not read the file. Check access and free space.</string>
+    <string name="library_error">Could not access your library. Check free space and try again.</string>
+    <string name="unavailable">This poem is no longer available.</string>
+
+    <!-- Settings, Languages & Fonts -->
+    <string name="settings_display">Display &amp; Typography</string>
+    <string name="appearance">Appearance</string>
+    <string name="appearance_system">System</string>
+    <string name="appearance_light">Light</string>
+    <string name="appearance_dark">Dark</string>
+    <string name="app_language">App Language</string>
+    <string name="language_footer">Interface language is independent of the language of the poems you read.</string>
+    <string name="lang_other">Other</string>
+    <string name="poem_language_code">Language tag (e.g. es, fr, ja, pt-BR)</string>
+    <string name="lang_zh">Chinese</string>
+    <string name="lang_zh_hans">Simplified Chinese</string>
+    <string name="lang_zh_hant">Traditional Chinese</string>
+    <string name="lang_en">English</string>
+    <string name="reduce_transparency">Reduce Transparency</string>
+    <string name="reduce_transparency_sub">Replace floating glass blur with solid tinted surfaces</string>
+    <string name="blur_unavailable_note">Live backdrop blur requires Android 12 or newer; solid tinted surfaces are used on this device.</string>
+
+    <string name="font_workshop">Font Workshop</string>
+    <string name="font_system_default">System Serif</string>
+    <string name="font_preview_label">Live Bilingual Preview</string>
+    <string name="font_chinese_section">Chinese</string>
+    <string name="font_english_section">Western</string>
+    <string name="font_files_section">Imported Fonts</string>
+    <string name="import_font">Import Local Font (.ttf / .otf)</string>
+    <string name="font_import_hint">Choose one or more TTF or OTF files on this device.</string>
+    <string name="font_workshop_footer">Imported fonts are stored on this device only.</string>
+    <string name="font_imported">Font imported</string>
+    <string name="font_bad_type">Select a .ttf or .otf font file.</string>
+    <string name="font_too_large">Font file exceeds the 40 MB limit.</string>
+    <string name="font_invalid">Could not load this font file.</string>
+    <string name="delete_font">Delete font</string>
+    <string name="delete_font_title">Delete \"%1$s\"?</string>
+    <string name="delete_font_body">Any language using this font will fall back to System Serif.</string>
+
+    <!-- About -->
+    <string name="about">About Verse</string>
+    <string name="local_first_title">Local-First &amp; Private</string>
+    <string name="local_first_body">No account, no analytics, no central server. Network is used only when you explicitly run BYOK translation or WebDAV sync.</string>
+    <string name="version_and_licenses">Version &amp; Licenses</string>
+    <string name="about_summary">Verse %1$s · Local-first multilingual poetry reader.</string>
+    <string name="unicode_license_title">Unicode Character Folding Notice</string>
+
+    <!-- Contextual Explanation & BYOK Translation -->
+    <string name="context_explain_title">Context Explain</string>
+    <string name="context_phrase_label">Selected line or phrase</string>
+    <string name="offline_notes_section">Offline Pack Notes</string>
+    <string name="offline_notes_general">Notes included with this poem:</string>
+    <string name="offline_notes_empty">No offline notes matched this phrase in the current pack.</string>
+    <string name="ai_explain_section">AI Literary Context (BYOK)</string>
+    <string name="ai_explain_unconfigured">Configure an OpenAI-compatible AI model in Settings to stream literal meaning, allusions, and nuance here.</string>
+    <string name="ai_streaming">Streaming explanation…</string>
+    <string name="ai_explain_now">Explain with AI</string>
+    <string name="ai_explain_again">Refresh Explanation</string>
+    <string name="save_as_excerpt">Save Excerpt</string>
+
+    <string name="translation_sheet_title">Translations</string>
+    <string name="available_translations">Available Renditions</string>
+    <string name="preset_translation">Pack Preset Translation</string>
+    <string name="offline_preset_badge">Bundled with pack · Offline</string>
+    <string name="cached_offline_badge">Cached locally</string>
+    <string name="cached_other_config">Cached with different settings</string>
+    <string name="use_cached_translation">Read cached translation</string>
+    <string name="translation_history">Earlier translations</string>
+    <string name="translation_history_detail">These translations are for another edition of this poem. Tap to read them separately from the current text.</string>
+    <string name="byok_translate_section">Translate with Your Engine (BYOK)</string>
+    <string name="settings_action">Configure</string>
+    <string name="translating_live">Translating…</string>
+    <string name="translate_now">Translate &amp; Cache</string>
+    <string name="byok_provider_unconfigured">Add your own API key in Settings to translate directly from this device without any relay server.</string>
+    <string name="configure_translation_engines">Configure Engines &amp; Keys</string>
+    <string name="translation_saved">Translation saved to offline cache</string>
+    <string name="translation_failed">Translation request failed. Check network and credentials.</string>
+
+    <string name="settings_services">Translation &amp; Sync</string>
+    <string name="translation_settings_title">Translation &amp; AI (BYOK)</string>
+    <string name="active_provider_header">Active Engine</string>
+    <string name="provider_openai">OpenAI-Compatible AI</string>
+    <string name="provider_azure">Azure AI Translator</string>
+    <string name="provider_google">Google Cloud</string>
+    <string name="provider_deepl">DeepL API</string>
+    <string name="provider_youdao">Youdao Zhiyun</string>
+    <string name="provider_libretranslate">LibreTranslate</string>
+    <string name="guide_openai">Stream translations and explanations from an OpenAI-compatible service. Use HTTPS for remote servers. Only localhost and 127.0.0.1 allow HTTP without a key.</string>
+    <string name="guide_azure">Recommended free tier: Azure F0 offers 2M characters/month (~3,300 sonnets) and stops at quota without overage charges. Check Azure console for current pricing.</string>
+    <string name="guide_google">Google Cloud Translation v2 offers 500k characters/month free credit (~830 sonnets). Refer to Google Cloud billing console for live rates.</string>
+    <string name="guide_deepl">Keys ending in :fx automatically use api-free.deepl.com. Verify current Developer / Growth quotas in your DeepL account console.</string>
+    <string name="guide_youdao">Direct connection to Youdao Zhiyun API (settled daily). Recommended: enable a 10 CNY balance alert in your Youdao console.</string>
+    <string name="guide_libretranslate">Connect to your self-hosted or community LibreTranslate instance with zero cloud fees.</string>
+
+    <string name="openai_base_url">Base URL</string>
+    <string name="openai_model">Model Name</string>
+    <string name="api_key_label">API Key</string>
+    <string name="azure_key_label">Azure Subscription Key</string>
+    <string name="azure_region_label">Azure Region (optional)</string>
+    <string name="google_key_label">Google Cloud API Key</string>
+    <string name="deepl_key_label">DeepL Auth Key</string>
+    <string name="youdao_app_key">Youdao App ID</string>
+    <string name="youdao_app_secret">Youdao App Secret</string>
+    <string name="libre_endpoint_label">LibreTranslate Server URL</string>
+    <string name="libre_key_optional">API Key (optional)</string>
+    <string name="secret_saved_placeholder">Encrypted in Android Keystore</string>
+    <string name="secret_enter_placeholder">Enter key or secret</string>
+    <string name="secret_saved_badge">Encrypted in Keystore</string>
+    <string name="secret_not_set_badge">Not set</string>
+    <string name="secret_destination_required">Enter the HTTPS address and required account first. Omit login details, query parameters and fragments from URLs. Local services without a key can skip this step.</string>
+    <string name="secret_rebind">The old credential is inactive for these settings. Check the address and account, then enter a new credential. Saving replaces the old one.</string>
+    <string name="secret_write_failed">Could not update encrypted credentials. Please try again.</string>
+    <string name="save_key">Save</string>
+    <string name="clear_key">Clear</string>
+    <string name="key_saved">Credential encrypted and saved</string>
+    <string name="key_cleared">Credential removed</string>
+    <string name="all_keys_cleared">All stored credentials cleared</string>
+
+    <string name="translation_defaults_header">Defaults</string>
+    <string name="default_target_lang">Target Language</string>
+    <string name="target_auto">Auto</string>
+    <string name="default_prompt_style">Default Poetry Style</string>
+    <string name="style_literal">Literal</string>
+    <string name="style_poetic">Poetic</string>
+    <string name="style_vernacular">Vernacular</string>
+    <string name="poetry_prompts_header">Editable Poetry System Prompts</string>
+    <string name="reset_prompts">Reset Prompts to Default</string>
+    <string name="security_vault_header">Credential Security</string>
+    <string name="security_vault_footer">All API keys and WebDAV passwords are encrypted with hardware-backed AES-256-GCM via Android Keystore. Requests go directly from your device to your chosen provider.</string>
+    <string name="clear_all_keys">Clear All Stored Credentials</string>
+    <string name="clear_all_keys_body">This removes all encrypted translation API keys and your WebDAV password from this device.</string>
+
+    <!-- WebDAV Sync & Local Backup -->
+    <string name="sync_backup_title">Sync &amp; Backup</string>
+    <string name="webdav_configured_short">WebDAV</string>
+    <string name="local_only_short">Local</string>
+    <string name="webdav_section">Decentralized WebDAV Sync</string>
+    <string name="webdav_intro">Sync favorites, excerpts, and anthologies over HTTPS. Use a trusted WebDAV account because the server can read the JSON snapshot. Poem packs and keys stay on this device.</string>
+    <string name="webdav_server_url">WebDAV Server URL</string>
+    <string name="webdav_username">Username</string>
+    <string name="webdav_password">App Password</string>
+    <string name="webdav_remote_path">Remote Folder</string>
+    <string name="webdav_last_sync">Last synced: %1$s</string>
+    <string name="webdav_syncing">Syncing personal assets…</string>
+    <string name="webdav_test">Test</string>
+    <string name="webdav_sync_now">Sync Now</string>
+    <string name="webdav_test_ok">Connection verified</string>
+    <string name="webdav_sync_done">Personal assets synced</string>
+    <string name="webdav_sync_summary">Merged %1$s · %2$s · %3$s</string>
+    <string name="webdav_failed">WebDAV sync failed. Verify URL, credentials, and network.</string>
+    <string name="local_backup_section">Offline Snapshot Backup</string>
+    <string name="local_backup_footer">Export or restore your favorites, excerpts, and custom anthologies as a plain JSON snapshot without any network.</string>
+    <string name="export_local_backup">Export Personal Snapshot (.json)</string>
+    <string name="export_local_backup_sub">Save favorites, excerpts, and anthologies locally</string>
+    <string name="import_local_backup">Import &amp; Merge Snapshot (.json)</string>
+    <string name="import_local_backup_sub">Merge a previous backup without losing newer edits</string>
+    <string name="backup_exported">Personal backup exported</string>
+    <string name="backup_restored">Personal backup merged</string>
+    <string name="backup_invalid">Could not read backup file. Choose a valid Verse JSON snapshot.</string>
+
+    <!-- Private Pack Creator & Anthology Pack Export -->
+    <string name="create_private_pack">Write Private Poem Pack</string>
+    <string name="create_private_pack_sub">Paste poems or drafts to build a local .poepack</string>
+    <string name="quick_pack_hint">Separate multiple poems with a line containing ---. The first line becomes the title; an optional second line starting with \"Author:\" sets the poet.</string>
+    <string name="quick_pack_name">Pack Name</string>
+    <string name="quick_pack_author">Default Author</string>
+    <string name="quick_pack_body_label">Poems Text</string>
+    <string name="quick_pack_body_placeholder">Evening Rain\nAuthor: Self\n\nSoft lanterns blur along the lane…</string>
+    <string name="quick_pack_build_import">Build &amp; Import Pack</string>
+    <string name="private_pack_created">Private poem pack created and imported</string>
+    <string name="export_poepack">Export Anthology (.poepack)</string>
+
+    <!-- Home-Screen Widgets -->
+    <string name="widget_quote_label">Verse · Daily Quote (2×2)</string>
+    <string name="widget_quote_desc">A serene daily poetry couplet from your local packs.</string>
+    <string name="widget_poem_label">Verse · Daily Poem (4×2)</string>
+    <string name="widget_poem_desc">Today\'s short poem card from your local packs.</string>
+    <string name="widget_preview_body">A thing of beauty is a joy for ever.</string>
+    <string name="widget_preview_author">—  John Keats</string>
+    <string name="widget_empty_body">Import a poem pack in Verse to display today\'s poem.</string>
+
+    <!-- Plurals -->
+    <plurals name="poems">
+        <item quantity="one">%1$d poem</item>
+        <item quantity="other">%1$d poems</item>
+    </plurals>
+    <plurals name="translations">
+        <item quantity="one">%1$d translation</item>
+        <item quantity="other">%1$d translations</item>
+    </plurals>
+    <plurals name="lines">
+        <item quantity="one">%1$d line</item>
+        <item quantity="other">%1$d lines</item>
+    </plurals>
+    <plurals name="fonts">
+        <item quantity="one">%1$d font</item>
+        <item quantity="other">%1$d fonts</item>
+    </plurals>
+    <plurals name="facet_max_lines_value">
+        <item quantity="one">Up to %1$d line</item>
+        <item quantity="other">Up to %1$d lines</item>
+    </plurals>
+    <plurals name="favorites_count">
+        <item quantity="one">%1$d favorite</item>
+        <item quantity="other">%1$d favorites</item>
+    </plurals>
+    <plurals name="excerpts">
+        <item quantity="one">%1$d excerpt</item>
+        <item quantity="other">%1$d excerpts</item>
+    </plurals>
+    <plurals name="anthologies">
+        <item quantity="one">%1$d anthology</item>
+        <item quantity="other">%1$d anthologies</item>
+    </plurals>
+    <string name="ink_display">E Ink · Black on white, reduced motion. Tap the left or right edge to turn pages, or the center to toggle controls.</string>
+    <string name="ink_mode">E Ink mode</string>
+    <string name="reading_type">Reading text</string>
+    <string name="text_size">Text size</string>
+    <string name="text_weight">Weight</string>
+    <string name="weight_theme">Theme</string>
+    <string name="weight_regular">Regular</string>
+    <string name="weight_medium">Medium</string>
+    <string name="weight_bold">Bold</string>
+    <string name="text_alignment">Alignment</string>
+    <string name="align_auto">Auto</string>
+    <string name="align_start">Start</string>
+    <string name="align_center">Center</string>
+    <string name="font_manage">Manage</string>
+</resources>

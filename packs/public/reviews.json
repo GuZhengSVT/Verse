@@ -1,0 +1,351 @@
+{
+  "zh-core-classics.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "230239545b815dcae5f5490cc2edbfc28601d36bf5cee786a4923e7970376e34",
+      "poems.jsonl": "4dbdc84968c8e2bd211903006abfe4a008665e1e2a0aac7ee2f1f31ae094a661"
+    }
+  },
+  "en-core-classics.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/en",
+    "basis": "仅取早期原诗，无第三方译注或现代版式。作者最晚于 1941 年去世，原作已于 1922 年及以前刊行。逐篇保留电子书目录链接。公版范围限定中美。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "5114714a38db1050b53809cf2faeb10d3328e0fb9d49c288c646c6e5612228e7",
+      "poems.jsonl": "2eae42e1a75acc819d9dc700372be4a9ecf0cee569c52b1eb5b27df09b0c63c1"
+    }
+  },
+  "zh-baijuyi.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-baijuyi",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "fa72809e019dfdcc2ef44bf855014bc6374859bc954791455fd88b558923affe",
+      "poems.jsonl": "6b62c3693443f336efaccb67c3ced73fa61a6ab10f3dc3cebd346bb435c22997"
+    }
+  },
+  "zh-chan.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-chan",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "7b538f16973326dc4c5c2e2463526b66113574eabbe47d1e30ef0e18e83a5d75",
+      "poems.jsonl": "ce6ba3b9d6c9e10af191ca8be51837e338a3db9e4194ae9c8c4616e1bc877556"
+    }
+  },
+  "zh-dufu.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-dufu",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "96f0db1dd2310efb3bfa8ab7036ca416eea1cb06575c8a810b1b185b1584ba95",
+      "poems.jsonl": "29a9d57a4fb639056bde4b9626d417b9267ed1b4b5295fdff8560dae5f454cc3"
+    }
+  },
+  "zh-early-tang.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-early-tang",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "721783791f8c61f3c8aeb1e981c815e217d07bd750b00a604397f589c9fd944f",
+      "poems.jsonl": "2813cd819f55fb61c8de7292fbdb553df47ab16db4521c444fd7b6c630fc7f14"
+    }
+  },
+  "zh-frontier.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-frontier",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "227b3427ce8c75a4606c996e5565cc702f98fe4b3d4cf2876e18fe6e89e8c647",
+      "poems.jsonl": "938c877bd95899b00c4555588d614d84aa44e27a6d94ae1f9fefbfeb2d9c9f6c"
+    }
+  },
+  "zh-libai.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-libai",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "749638459dff6924aa61c14a16fce77e807546537686402272b1649e7a9b31a9",
+      "poems.jsonl": "79c85912681b95821f4b6fafcc060f449bef5498ccd0c071639c7b162724dd72"
+    }
+  },
+  "zh-lihe.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-lihe",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "48aaccf38aab3492e21593e9dc91681f45b39fbe38f9ea19d5cfff021b75cbf2",
+      "poems.jsonl": "622b7e9bb212ba187839dc137e08d6992f5d20deea77a10228f9262871a27b2f"
+    }
+  },
+  "zh-lishangyin.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-lishangyin",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "e1693ca88b0b133b3800683f6fa59b07669f8e9cbc012a657982840244606719",
+      "poems.jsonl": "e382ece2c94715f74d798a00e69eaa9223b88e90df19f7be6d86c15d1feec94d"
+    }
+  },
+  "zh-luyou.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-luyou",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "770633f5835dc3bcc51f42e8b1057ebb1a685a2effcb6f80b7e421d7a3ccf830",
+      "poems.jsonl": "d3c1e2d8715c2549f2f1587084f24cd8a9394e32210568d35f995d3e08143ab0"
+    }
+  },
+  "zh-pastoral.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-pastoral",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "8887a8ce5cde609812cc595f739b4e9ae78c09c94043580203906c5a5962e0ec",
+      "poems.jsonl": "1332fd75d495fc04cfe7b888ecb30878c18f5022b84a5ca925070c70fc1094a7"
+    }
+  },
+  "zh-song-verse.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-song-verse",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "b001a8994614bb5c3f794612644214a1398206d8cb966ed01f93867e410d78f9",
+      "poems.jsonl": "aa59e992209ad645ba7d4348aecb15f9c1392d24d3629587dc2a41c3dbdb589c"
+    }
+  },
+  "zh-song-women.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-song-women",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "158aba2437ee3f5788cb4ed26855d7eeb6c97229725b64f07513dabe0ecd3b88",
+      "poems.jsonl": "bf9b8a874c4c5db86355d10984ef355a0b3034792e9a291d8f9f709dfefd8f92"
+    }
+  },
+  "zh-su-ci.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-su-ci",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "4d4c5b63bcdb92009a78429f73e346339b81f11bcb483779ce8280d590146707",
+      "poems.jsonl": "4527bc317814462e932faeec00e5fac0a8f8c1a4faac3304dda5e509f47ef85b"
+    }
+  },
+  "zh-sushi.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-sushi",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "dcbf4aa69dce5017a044c63625d5abefc007ba4c70295724ed41e6bcfb2aad07",
+      "poems.jsonl": "5b865806edc409af4e8692d7bd5d030676a7ec64acc9b587a210ae69c51aab46"
+    }
+  },
+  "zh-tang-more.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-tang-more",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "89cbdca29f870b5f4d160633c17f3d5d479af737ac7fb758ec9ce3ab92d0f4d0",
+      "poems.jsonl": "cb3f0523f69ea5c99efdea2f1a0013a4b0fb2dd4b4653eb33e656eae25540390"
+    }
+  },
+  "zh-tang-women.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-tang-women",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "451f8ce21c65f0f7428d9d7745f770b4db67334b3ce84f8ba2a12d7d3cc2e69a",
+      "poems.jsonl": "5a33fc4df33e961575d1e598130c4d48c65cc0c6640d4caf14fd48fba4a662ac"
+    }
+  },
+  "zh-wangwei.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-wangwei",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "6424c1ef58a6afb25129f38ee11fe513eeca6c9c4d1029005e6532b6d65ffa34",
+      "poems.jsonl": "ca3ddef196398965ca700b53752e862ee19793ec8fec6a8dd98016426a3e1d69"
+    }
+  },
+  "zh-women-ci.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-women-ci",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "0dbd48735de866c77fabcc2a681f71ca472acbced5efed7e9a71e90c293c3f40",
+      "poems.jsonl": "f58445f5d698ce8f6d91948c3f9e20a75ab1096d2f8026de7d7d271dcf34b0f4"
+    }
+  },
+  "zh-xin-ci.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-xin-ci",
+    "basis": "chinese-poetry@2.0.1 唐宋及古典底本，核对逐篇数据路径与随附 MIT 全文。保留原作署名及选编说明，简注仅选编自撰，无外部译文。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "3c011bb44daea0c2cd086a5016c6f8f042296c9e1d15625461b79ababb9b0682",
+      "poems.jsonl": "ba8d47b698346ea96222fa0100774f8bbd57be8213b45fbae95425d7bc4abd85"
+    }
+  },
+  "zh-tao.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-tao",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "51eb502bf1b997a93119b0dff045f778cd6007305e278bfaebb7b9e7d650856a",
+      "poems.jsonl": "e465a0492420b62cc2f5fccd661a496f64d74ad45bf79784ba6ca981f629610c"
+    }
+  },
+  "zh-late-jihai.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-late-jihai",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "a81f6b669df4bf16a9004b301e1bddbf734a9b0dba91ac896ff5793696da636d",
+      "poems.jsonl": "2c0ad05c86d8cf5d1d8c59bef169f52e05b55e1a17c1f6cc71448384c8336d82"
+    }
+  },
+  "zh-silla.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-silla",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "407e4554b860b5874ca4c5fe7f3bdb2b19bf6c1612a08828a9b7b8eb753bf393",
+      "poems.jsonl": "5e2749065cf15cc7972be33d6cabc274ab0f7e4c6847e29f0b200521e3952d6e"
+    }
+  },
+  "zh-japan-han.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-japan-han",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "b290b89ec64fa84ac01948f973ec05cc71d68dbf1a6791ff5ede5c2c1df19411",
+      "poems.jsonl": "2e93fbd3df1bacfc4aac3e44219d3d830c6bea09d84c3d9e75d780bb2870cb19"
+    }
+  },
+  "zh-vietnam-han.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-vietnam-han",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "3805f8616a5aea8ebdf58cbabef21802743c9ca57fd3dbd4b16abccbd865dcff",
+      "poems.jsonl": "a1f3bee8dcf6b204706793dd4ad22db3a93f6bd006cbf6f3e895d2cf7b0f3bba"
+    }
+  },
+  "zh-modern.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/zh-modern",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "6459ecba2a4ff2ffc0d06ed77aac702efb18d64d11b489ab96c46c5006e5a427",
+      "poems.jsonl": "83a44d875fd022554b05a9fad8a67172bd28ccbad757b658e2d036d0e6b0b5b8"
+    }
+  },
+  "ja-waka.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/ja-waka",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "907d15c582b4e8dcc3b0b5a6b8c6f42bc1b1d0f484d535f53f3734896f32c109",
+      "poems.jsonl": "9ba52632ca9964efef375dafaf0b7fa514ea15d93d83c0eaec43c1d97a0583f0",
+      "translations.jsonl": "c0066245107dcfeda6597303302534b121d0a10b289d99afb8f560a57f9dfe80"
+    }
+  },
+  "ja-haiku-tanka.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/ja-haiku-tanka",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "31bf001859d3aa5dfb3bb76ea943c454f3cfe24d905d82cfbfbdd7f79f903743",
+      "poems.jsonl": "2440ff99bf158f1188af541a0ee879acaa7c9e0a357e6cc30a74406903152a36",
+      "translations.jsonl": "f9c771003f646ea8f467a3bd531002da00b9939b823c26da704960c5e0b68609"
+    }
+  },
+  "it-classics.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/it-classics",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "2430502d510aa1e4369a020effb31658a97c80c9c18f47d777f36fbb59280400",
+      "poems.jsonl": "d34be872ac1b852574f5308425c3c323e6ce77fd111119b27809d57a77c88034",
+      "translations.jsonl": "9749a9b270530288dffd82e629ba0261a0f2ded1a6560026aa799cdd803bf19a"
+    }
+  },
+  "ru-lyrics.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/ru-lyrics",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "57c8937e71b3cf6a786e053ee58124c2ef7b06f22a2ec033d7a327e5fd8705e2",
+      "poems.jsonl": "991b03b8e0d1a7ef4cf9d5eff53f4e86e091ff58f33fc2bb05d44a99a8a3e290",
+      "translations.jsonl": "435bd2db2ab465d7e2bf24a9a2acab4d2b53566a78f82b96c8b6107e4937077a"
+    }
+  },
+  "la-lyrics.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/la-lyrics",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "ee24e77e5ea97750a81457339ea45b7e5e142953850e6e4e6d7720e57dd21e2f",
+      "poems.jsonl": "cb0f8d3ea85f41f7a9d00cbd81ef54c3a653de0957de31c8eafaf837bde37524",
+      "translations.jsonl": "c8c9d9b16aee99267d6ee2754a0f1ac49c1b71e2cda731e839338a9f0343bdf1"
+    }
+  },
+  "pl-sonety.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/pl-sonety",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "6f85ab836665c0716e3c526b4b76c3eeb089ebf5c946d8f163d568725bf39119",
+      "poems.jsonl": "122d2653c833c3801a566add872d462a51237374029a48523da9dcfb1ec29582",
+      "translations.jsonl": "e1f78d89a60448f2288d9f81c368603215221e1b97ec7c259ac47e66eb1cfef7"
+    }
+  },
+  "de-rilke-goethe.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/de-rilke-goethe",
+    "basis": "维基文库或维基语录早期原作。检查逐篇固定修订号、贡献者链接、改动说明和 CC BY-SA 4.0，所附译文仅取本选本标明的 AI 试译。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "ed8a53e52466476a5b206dacba462ac2852f06894d67374f865a9cc4f427f2aa",
+      "poems.jsonl": "bd09f046fd10a467a5df462e00773a01c0642a7999d43855a4ed4f7d56a5a8e1",
+      "translations.jsonl": "503e6b2d4d896976d24a6ad0c45e3fc85ff628d61523f0f298db0059f45ae56d"
+    }
+  },
+  "en-tagore.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/en-tagore",
+    "basis": "仅取早期原诗，无第三方译注或现代版式。作者最晚于 1941 年去世，原作已于 1922 年及以前刊行。逐篇保留电子书目录链接。公版范围限定中美。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "384b9890dd0b3133e20993b1136045022d182ecc79f7dd6c2abc987cb4a23bda",
+      "poems.jsonl": "ad921a610a051bd5bece572f28d20ea19410248d643c7b9dbb4546b219684e96"
+    }
+  },
+  "es-rimas.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/es-rimas",
+    "basis": "仅取早期原诗，无第三方译注或现代版式。作者最晚于 1941 年去世，原作已于 1922 年及以前刊行。逐篇保留电子书目录链接。公版范围限定中美。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "721768d4b1b69ce0b1cd53b99cea9d32af73a01ba0d325c49e3dc52c6e1f3b4f",
+      "poems.jsonl": "42a39d92504d57579c86f46913904a258dcb6859060f1bbc257ff06a58187939"
+    }
+  },
+  "fr-verse.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/fr-verse",
+    "basis": "仅取早期原诗，无第三方译注或现代版式。作者最晚于 1941 年去世，原作已于 1922 年及以前刊行。逐篇保留电子书目录链接。公版范围限定中美。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "49e5b18da787cebef08884c3cda824a5a0763239f54220f66f84480ab0a7fb23",
+      "poems.jsonl": "ede4741f9c975b856154fc2273d83988e02621c90a6b81609919d7c8b05a8a87"
+    }
+  },
+  "de-lyrik.poepack": {
+    "reviewed_by": "Verse-0.2.0/Codex-source-review/de-lyrik",
+    "basis": "仅取早期原诗，无第三方译注或现代版式。作者最晚于 1941 年去世，原作已于 1922 年及以前刊行。逐篇保留电子书目录链接。公版范围限定中美。 依据项目所有者本次公开发布指令，仅限此处核对的选本。非人工逐字校勘。",
+    "redistribution_approved": true,
+    "inputs_sha256": {
+      "manifest.json": "30639e615a4c7f43f2ff8cea4291e93eb766114dcfb6b37a367016250dec00fd",
+      "poems.jsonl": "ac1aeea1cee5336dbde1a87fdca2797f9e39c06850a4107bed131f466987c30c"
+    }
+  }
+}

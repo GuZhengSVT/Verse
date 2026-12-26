@@ -1,0 +1,978 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 1,
+    "identityHash": "575926ed21bc52373783efaad38b68a3",
+    "entities": [
+      {
+        "tableName": "packs",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`pack_id` TEXT NOT NULL, `name` TEXT NOT NULL, `schema_version` INTEGER NOT NULL, `content_version` TEXT NOT NULL, `languages` TEXT NOT NULL, `license` TEXT NOT NULL, `jurisdiction_tier` TEXT NOT NULL, `attribution` TEXT NOT NULL, `source_url` TEXT, `sha256` TEXT NOT NULL, `poem_count` INTEGER NOT NULL, `enabled` INTEGER NOT NULL, `installed_at` INTEGER NOT NULL, PRIMARY KEY(`pack_id`))",
+        "fields": [
+          {
+            "fieldPath": "packId",
+            "columnName": "pack_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "schemaVersion",
+            "columnName": "schema_version",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "contentVersion",
+            "columnName": "content_version",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "languages",
+            "columnName": "languages",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "license",
+            "columnName": "license",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "jurisdictionTier",
+            "columnName": "jurisdiction_tier",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "attribution",
+            "columnName": "attribution",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceUrl",
+            "columnName": "source_url",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "sha256",
+            "columnName": "sha256",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "poemCount",
+            "columnName": "poem_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "enabled",
+            "columnName": "enabled",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "installedAt",
+            "columnName": "installed_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "pack_id"
+          ]
+        }
+      },
+      {
+        "tableName": "poems",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `pack_id` TEXT NOT NULL, `canonical_key` TEXT NOT NULL, `lang` TEXT NOT NULL, `title` TEXT NOT NULL, `author` TEXT NOT NULL, `subtitle` TEXT, `author_en` TEXT, `era` TEXT, `form` TEXT, `lines_json` TEXT NOT NULL, `line_count` INTEGER NOT NULL, `preview` TEXT NOT NULL, `notes_json` TEXT NOT NULL, `quality_score` REAL NOT NULL, `source_url` TEXT, FOREIGN KEY(`pack_id`) REFERENCES `packs`(`pack_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "packId",
+            "columnName": "pack_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "canonicalKey",
+            "columnName": "canonical_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lang",
+            "columnName": "lang",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "subtitle",
+            "columnName": "subtitle",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "authorEn",
+            "columnName": "author_en",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "era",
+            "columnName": "era",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "form",
+            "columnName": "form",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "lines",
+            "columnName": "lines_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lineCount",
+            "columnName": "line_count",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "preview",
+            "columnName": "preview",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "notes",
+            "columnName": "notes_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "qualityScore",
+            "columnName": "quality_score",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceUrl",
+            "columnName": "source_url",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_poems_pack_id_canonical_key",
+            "unique": true,
+            "columnNames": [
+              "pack_id",
+              "canonical_key"
+            ],
+            "orders": [],
+            "createSql": "CREATE UNIQUE INDEX IF NOT EXISTS `index_poems_pack_id_canonical_key` ON `${TABLE_NAME}` (`pack_id`, `canonical_key`)"
+          },
+          {
+            "name": "index_poems_canonical_key",
+            "unique": false,
+            "columnNames": [
+              "canonical_key"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_poems_canonical_key` ON `${TABLE_NAME}` (`canonical_key`)"
+          },
+          {
+            "name": "index_poems_lang",
+            "unique": false,
+            "columnNames": [
+              "lang"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_poems_lang` ON `${TABLE_NAME}` (`lang`)"
+          },
+          {
+            "name": "index_poems_author",
+            "unique": false,
+            "columnNames": [
+              "author"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_poems_author` ON `${TABLE_NAME}` (`author`)"
+          },
+          {
+            "name": "index_poems_era",
+            "unique": false,
+            "columnNames": [
+              "era"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_poems_era` ON `${TABLE_NAME}` (`era`)"
+          },
+          {
+            "name": "index_poems_form",
+            "unique": false,
+            "columnNames": [
+              "form"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_poems_form` ON `${TABLE_NAME}` (`form`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "packs",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "pack_id"
+            ],
+            "referencedColumns": [
+              "pack_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "translations",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`poem_id` INTEGER NOT NULL, `target_lang` TEXT NOT NULL, `provider` TEXT NOT NULL, `translator_credit` TEXT NOT NULL, `translated_title` TEXT, `translated_lines_json` TEXT NOT NULL, `style` TEXT, `source_url` TEXT, PRIMARY KEY(`poem_id`, `target_lang`, `provider`), FOREIGN KEY(`poem_id`) REFERENCES `poems`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "poemId",
+            "columnName": "poem_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetLang",
+            "columnName": "target_lang",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "provider",
+            "columnName": "provider",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translatorCredit",
+            "columnName": "translator_credit",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translatedTitle",
+            "columnName": "translated_title",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "translatedLines",
+            "columnName": "translated_lines_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "style",
+            "columnName": "style",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "sourceUrl",
+            "columnName": "source_url",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "poem_id",
+            "target_lang",
+            "provider"
+          ]
+        },
+        "foreignKeys": [
+          {
+            "table": "poems",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "poem_id"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "poem_facets",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`poem_id` INTEGER NOT NULL, `dimension` TEXT NOT NULL, `value` TEXT NOT NULL, PRIMARY KEY(`poem_id`, `dimension`, `value`), FOREIGN KEY(`poem_id`) REFERENCES `poems`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "poemId",
+            "columnName": "poem_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "dimension",
+            "columnName": "dimension",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "value",
+            "columnName": "value",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "poem_id",
+            "dimension",
+            "value"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_poem_facets_dimension_value_poem_id",
+            "unique": false,
+            "columnNames": [
+              "dimension",
+              "value",
+              "poem_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_poem_facets_dimension_value_poem_id` ON `${TABLE_NAME}` (`dimension`, `value`, `poem_id`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "poems",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "poem_id"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "favorites",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`canonical_key` TEXT NOT NULL, `title` TEXT NOT NULL, `author` TEXT NOT NULL, `added_at` INTEGER NOT NULL, PRIMARY KEY(`canonical_key`))",
+        "fields": [
+          {
+            "fieldPath": "canonicalKey",
+            "columnName": "canonical_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "addedAt",
+            "columnName": "added_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "canonical_key"
+          ]
+        }
+      },
+      {
+        "tableName": "excerpts",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`excerpt_id` TEXT NOT NULL, `canonical_key` TEXT NOT NULL, `title` TEXT NOT NULL, `author` TEXT NOT NULL, `lang` TEXT NOT NULL, `selected_text` TEXT NOT NULL, `start_line` INTEGER NOT NULL, `end_line` INTEGER NOT NULL, `user_note` TEXT, `ai_explanation` TEXT, `created_at` INTEGER NOT NULL, `updated_at` INTEGER NOT NULL DEFAULT 0, PRIMARY KEY(`excerpt_id`))",
+        "fields": [
+          {
+            "fieldPath": "excerptId",
+            "columnName": "excerpt_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "canonicalKey",
+            "columnName": "canonical_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lang",
+            "columnName": "lang",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selectedText",
+            "columnName": "selected_text",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "startLine",
+            "columnName": "start_line",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endLine",
+            "columnName": "end_line",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "userNote",
+            "columnName": "user_note",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "aiExplanation",
+            "columnName": "ai_explanation",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "created_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "0"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "excerpt_id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_excerpts_canonical_key",
+            "unique": false,
+            "columnNames": [
+              "canonical_key"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_excerpts_canonical_key` ON `${TABLE_NAME}` (`canonical_key`)"
+          },
+          {
+            "name": "index_excerpts_created_at",
+            "unique": false,
+            "columnNames": [
+              "created_at"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_excerpts_created_at` ON `${TABLE_NAME}` (`created_at`)"
+          }
+        ]
+      },
+      {
+        "tableName": "collections",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`collection_id` TEXT NOT NULL, `title` TEXT NOT NULL, `description` TEXT NOT NULL, `cover_style` TEXT NOT NULL, `updated_at` INTEGER NOT NULL, PRIMARY KEY(`collection_id`))",
+        "fields": [
+          {
+            "fieldPath": "collectionId",
+            "columnName": "collection_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "description",
+            "columnName": "description",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "coverStyle",
+            "columnName": "cover_style",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "updatedAt",
+            "columnName": "updated_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "collection_id"
+          ]
+        }
+      },
+      {
+        "tableName": "collection_items",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`collection_id` TEXT NOT NULL, `canonical_key` TEXT NOT NULL, `title` TEXT NOT NULL, `author` TEXT NOT NULL, `sort_order` INTEGER NOT NULL, `added_at` INTEGER NOT NULL, PRIMARY KEY(`collection_id`, `canonical_key`), FOREIGN KEY(`collection_id`) REFERENCES `collections`(`collection_id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "collectionId",
+            "columnName": "collection_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "canonicalKey",
+            "columnName": "canonical_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sortOrder",
+            "columnName": "sort_order",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "addedAt",
+            "columnName": "added_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "collection_id",
+            "canonical_key"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_collection_items_collection_id_sort_order",
+            "unique": false,
+            "columnNames": [
+              "collection_id",
+              "sort_order"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_collection_items_collection_id_sort_order` ON `${TABLE_NAME}` (`collection_id`, `sort_order`)"
+          },
+          {
+            "name": "index_collection_items_canonical_key",
+            "unique": false,
+            "columnNames": [
+              "canonical_key"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_collection_items_canonical_key` ON `${TABLE_NAME}` (`canonical_key`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "collections",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "collection_id"
+            ],
+            "referencedColumns": [
+              "collection_id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "ai_translations",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`canonical_key` TEXT NOT NULL, `target_lang` TEXT NOT NULL, `provider` TEXT NOT NULL, `style` TEXT NOT NULL, `model` TEXT NOT NULL, `translator_credit` TEXT NOT NULL, `translated_title` TEXT, `translated_lines_json` TEXT NOT NULL, `created_at` INTEGER NOT NULL, `source_hash` TEXT NOT NULL, `config_hash` TEXT NOT NULL, PRIMARY KEY(`canonical_key`, `target_lang`, `provider`, `style`, `model`, `source_hash`, `config_hash`))",
+        "fields": [
+          {
+            "fieldPath": "canonicalKey",
+            "columnName": "canonical_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "targetLang",
+            "columnName": "target_lang",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "provider",
+            "columnName": "provider",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "style",
+            "columnName": "style",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "model",
+            "columnName": "model",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translatorCredit",
+            "columnName": "translator_credit",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translatedTitle",
+            "columnName": "translated_title",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "translatedLines",
+            "columnName": "translated_lines_json",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "createdAt",
+            "columnName": "created_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sourceHash",
+            "columnName": "source_hash",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "configHash",
+            "columnName": "config_hash",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "canonical_key",
+            "target_lang",
+            "provider",
+            "style",
+            "model",
+            "source_hash",
+            "config_hash"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_ai_translations_canonical_key",
+            "unique": false,
+            "columnNames": [
+              "canonical_key"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_ai_translations_canonical_key` ON `${TABLE_NAME}` (`canonical_key`)"
+          }
+        ]
+      },
+      {
+        "tableName": "tombstones",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`kind` TEXT NOT NULL, `item_key` TEXT NOT NULL, `deleted_at` INTEGER NOT NULL, PRIMARY KEY(`kind`, `item_key`))",
+        "fields": [
+          {
+            "fieldPath": "kind",
+            "columnName": "kind",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "itemKey",
+            "columnName": "item_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deletedAt",
+            "columnName": "deleted_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "kind",
+            "item_key"
+          ]
+        }
+      },
+      {
+        "tableName": "search_documents",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `poem_id` INTEGER NOT NULL, `title` TEXT NOT NULL, `author` TEXT NOT NULL, `body` TEXT NOT NULL, `translation` TEXT NOT NULL, FOREIGN KEY(`poem_id`) REFERENCES `poems`(`id`) ON UPDATE NO ACTION ON DELETE CASCADE )",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "poemId",
+            "columnName": "poem_id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "body",
+            "columnName": "body",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translation",
+            "columnName": "translation",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_search_documents_poem_id",
+            "unique": false,
+            "columnNames": [
+              "poem_id"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_search_documents_poem_id` ON `${TABLE_NAME}` (`poem_id`)"
+          }
+        ],
+        "foreignKeys": [
+          {
+            "table": "poems",
+            "onDelete": "CASCADE",
+            "onUpdate": "NO ACTION",
+            "columns": [
+              "poem_id"
+            ],
+            "referencedColumns": [
+              "id"
+            ]
+          }
+        ]
+      },
+      {
+        "tableName": "poems_fts_zh",
+        "createSql": "CREATE VIRTUAL TABLE IF NOT EXISTS `${TABLE_NAME}` USING FTS5(`title`, `author`, `body`, `translation`, tokenize=`unicode61`, content=`search_documents`, content_rowid=`id`)",
+        "fields": [
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "body",
+            "columnName": "body",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translation",
+            "columnName": "translation",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": []
+        },
+        "ftsVersion": "FTS5",
+        "ftsOptions": {
+          "tokenizer": "unicode61",
+          "tokenizerArgs": [],
+          "contentTable": "search_documents",
+          "languageIdColumnName": "",
+          "matchInfo": "FTS4",
+          "notIndexedColumns": [],
+          "prefixSizes": [],
+          "preferredOrder": "ASC",
+          "contentRowId": "id",
+          "columnSize": true,
+          "detail": "FULL"
+        },
+        "contentSyncTriggers": [
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_zh_BEFORE_UPDATE BEFORE UPDATE ON `search_documents` BEGIN DELETE FROM `poems_fts_zh` WHERE `rowid`=OLD.`id`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_zh_BEFORE_DELETE BEFORE DELETE ON `search_documents` BEGIN DELETE FROM `poems_fts_zh` WHERE `rowid`=OLD.`id`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_zh_AFTER_UPDATE AFTER UPDATE ON `search_documents` BEGIN INSERT INTO `poems_fts_zh`(`rowid`, `title`, `author`, `body`, `translation`) VALUES (NEW.`id`, NEW.`title`, NEW.`author`, NEW.`body`, NEW.`translation`); END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_zh_AFTER_INSERT AFTER INSERT ON `search_documents` BEGIN INSERT INTO `poems_fts_zh`(`rowid`, `title`, `author`, `body`, `translation`) VALUES (NEW.`id`, NEW.`title`, NEW.`author`, NEW.`body`, NEW.`translation`); END"
+        ]
+      },
+      {
+        "tableName": "poems_fts_en",
+        "createSql": "CREATE VIRTUAL TABLE IF NOT EXISTS `${TABLE_NAME}` USING FTS5(`title`, `author`, `body`, `translation`, tokenize=`porter unicode61 remove_diacritics 1`, content=`search_documents`, content_rowid=`id`)",
+        "fields": [
+          {
+            "fieldPath": "title",
+            "columnName": "title",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "author",
+            "columnName": "author",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "body",
+            "columnName": "body",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "translation",
+            "columnName": "translation",
+            "affinity": "TEXT",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": []
+        },
+        "ftsVersion": "FTS5",
+        "ftsOptions": {
+          "tokenizer": "porter",
+          "tokenizerArgs": [
+            "unicode61",
+            "remove_diacritics",
+            "1"
+          ],
+          "contentTable": "search_documents",
+          "languageIdColumnName": "",
+          "matchInfo": "FTS4",
+          "notIndexedColumns": [],
+          "prefixSizes": [],
+          "preferredOrder": "ASC",
+          "contentRowId": "id",
+          "columnSize": true,
+          "detail": "FULL"
+        },
+        "contentSyncTriggers": [
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_en_BEFORE_UPDATE BEFORE UPDATE ON `search_documents` BEGIN DELETE FROM `poems_fts_en` WHERE `rowid`=OLD.`id`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_en_BEFORE_DELETE BEFORE DELETE ON `search_documents` BEGIN DELETE FROM `poems_fts_en` WHERE `rowid`=OLD.`id`; END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_en_AFTER_UPDATE AFTER UPDATE ON `search_documents` BEGIN INSERT INTO `poems_fts_en`(`rowid`, `title`, `author`, `body`, `translation`) VALUES (NEW.`id`, NEW.`title`, NEW.`author`, NEW.`body`, NEW.`translation`); END",
+          "CREATE TRIGGER IF NOT EXISTS room_fts_content_sync_poems_fts_en_AFTER_INSERT AFTER INSERT ON `search_documents` BEGIN INSERT INTO `poems_fts_en`(`rowid`, `title`, `author`, `body`, `translation`) VALUES (NEW.`id`, NEW.`title`, NEW.`author`, NEW.`body`, NEW.`translation`); END"
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '575926ed21bc52373783efaad38b68a3')"
+    ]
+  }
+}

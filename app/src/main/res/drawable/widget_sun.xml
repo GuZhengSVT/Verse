@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp" android:height="16dp"
+    android:viewportWidth="56" android:viewportHeight="16">
+    <!-- Sun and swifts. -->
+    <path android:fillColor="@color/widget_accent" android:fillAlpha="0.84"
+        android:pathData="M48,1a7,7 0,1 1,0,14a7,7 0,1 1,0,-14" />
+    <path android:fillColor="@color/widget_accent" android:fillAlpha="0.7"
+        android:pathData="M15,4Q19,4 21,7Q23,3 29,2Q23,4 21,9Q19,6 15,4 M2,12Q5,11 8,13Q10,10 14,10Q10,11 8,15Q6,13 2,12" />
+</vector>

@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="156dp" android:height="76dp"
+    android:viewportWidth="156" android:viewportHeight="76">
+    <!-- Three receding ridges. -->
+    <path android:fillColor="@color/widget_accent" android:fillAlpha="0.05"
+        android:pathData="M0,76 Q29,70 46,60 L56,58 Q68,53 79,44 L85,43 93,38 Q97,35 102,39 L108,41 114,46 Q124,53 136,54 L156,61 V76Z" />
+    <path android:fillColor="@color/widget_accent" android:fillAlpha="0.08"
+        android:pathData="M34,76 Q48,74 68,64 L76,63 Q91,55 98,55 L110,51 Q121,46 129,39 L133,39 140,34 Q146,32 156,25 V76Z" />
+    <path android:fillColor="@color/widget_accent" android:fillAlpha="0.14"
+        android:pathData="M75,76 Q99,73 114,64 L120,63 Q138,58 146,49 L156,44 V76Z" />
+</vector>

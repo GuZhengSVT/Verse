@@ -1,0 +1,7 @@
+*.sh text eol=lf
+gradlew text eol=lf
+*.poepack binary
+*.otf binary
+*.ttf binary
+*.png binary
+*.zip binary
