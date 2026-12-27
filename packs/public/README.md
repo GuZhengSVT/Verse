@@ -1,6 +1,6 @@
-# 诗笺 · 0.2.0 公开诗包
+# 诗笺 · 0.2.1 公开诗包
 
-[下载合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/Verse-0.2.0-packs.zip) · [SHA256SUMS](SHA256SUMS)
+[下载合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.1/Verse-0.2.1-packs.zip) · [SHA256SUMS](SHA256SUMS)
 
 38 个诗包 · 21,443 篇原诗 · 338 篇中文 AI 试译
 

@@ -15,8 +15,8 @@ android {
         applicationId = "org.verse.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 12
-        versionName = "0.2.1-dev"
+        versionCode = 13
+        versionName = "0.2.1"
     }
 
     if (sqliteSandbox) {

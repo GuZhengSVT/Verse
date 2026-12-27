@@ -2,7 +2,7 @@
 <h1 align="center">诗笺 · Verse</h1>
 <p align="center">一款本地优先的 Android 诗歌阅读器，为手机与墨水屏阅读器设计。</p>
 <p align="center">
-  <a href="https://github.com/GuZhengSVT/Verse/releases/tag/v0.2.0">0.2.0 正式版</a> ·
+  <a href="https://github.com/GuZhengSVT/Verse/releases/tag/v0.2.1">0.2.1 正式版</a> ·
   <a href="packs/public/">诗包目录</a> ·
   <a href="fonts/licenses/README.md">字体目录</a> ·
   <a href="docs/POEPACK.md">制作诗包</a>
@@ -14,10 +14,10 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| [Verse-0.2.0.apk](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/Verse-0.2.0.apk) | Android 8.0 及以上，通用安装包 |
-| [诗包合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/Verse-0.2.0-packs.zip) | 38 个独立诗包，10 种原文语言，21,443 篇原诗和 338 篇中文 AI 试译 |
-| [字体合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/Verse-0.2.0-fonts.zip) | 7 款中文字体、9 款西文字体 |
-| [SHA256SUMS](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.0/SHA256SUMS) | APK 和两个压缩包的 SHA-256 校验值 |
+| [Verse-0.2.1.apk](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.1/Verse-0.2.1.apk) | Android 8.0 及以上，通用安装包 |
+| [诗包合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.1/Verse-0.2.1-packs.zip) | 38 个独立诗包，10 种原文语言，21,443 篇原诗和 338 篇中文 AI 试译 |
+| [字体合集](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.1/Verse-0.2.1-fonts.zip) | 7 款中文字体、9 款西文字体 |
+| [SHA256SUMS](https://github.com/GuZhengSVT/Verse/releases/download/v0.2.1/SHA256SUMS) | APK 和两个压缩包的 SHA-256 校验值 |
 
 安装后解压合集，按需导入。
 
