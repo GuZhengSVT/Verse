@@ -57,3 +57,15 @@ JDK 21 · Android SDK 37 · Build Tools 37.0.0 · NDK 28.2.13676358 · CMake 3.2
 ```
 
 [诗包格式](docs/POEPACK.md) · [SQLite 容器](docs/SQLITE_SANDBOX.md) · [示例](examples/demo/) · [字体来源](fonts/licenses/README.md)
+
+## 许可
+
+诗笺的原创源码（包括 Android 应用、诗库引擎、测试、构建脚本和诗包工具）采用 [CC BY-NC-SA 4.0](LICENSE)（[署名—非商业性使用—相同方式共享 4.0 国际版](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)）。
+
+仅限非商业性使用。分享时请注明作者 GuZhengSVT 和项目出处，附上许可文本或链接，并标明所做的修改。分享修改版时，须按协议的「相同方式共享」条款授权。鼓励同时公开对应版本的完整源码。
+
+源码许可不涵盖诗文、译文、字体、图标或截图。诗文和译文的来源、许可及核对范围见[公开诗包目录](packs/public/README.md)和各包的 `manifest.json`。[示例诗包](examples/demo/manifest.json)仅供本地测试。[字体](fonts/licenses/README.md)按各自的许可使用。
+
+繁简映射表 `HanTable.kt` 采用 [Unicode-3.0](app/src/main/assets/licenses/Unicode.txt)。Gradle Wrapper、SQLite 等第三方组件沿用各自的许可或公有领域声明。
+
+Copyright © 2026 GuZhengSVT
