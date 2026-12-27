@@ -45,6 +45,8 @@ internal object TranslationHttp {
             .header("Accept", if (stream != null) "text/event-stream, application/json" else "application/json")
             .apply { for ((name, value) in headers) header(name, value) }
             .build()
+        // Android permits HTTP for user-configured WebDAV servers. Keep remote translation HTTPS-only.
+        if (!request.url.isHttps && !request.url.isLoopback) throw TranslationException("HTTPS required")
         return suspendCancellableCoroutine { continuation ->
             val call = client.newCall(request)
             continuation.invokeOnCancellation { call.cancel() }

@@ -360,7 +360,12 @@
     <string name="webdav_configured_short">已配置 WebDAV</string>
     <string name="local_only_short">仅本机</string>
     <string name="webdav_section">WebDAV 去中心化同步</string>
-    <string name="webdav_intro">通过 HTTPS 合并收藏、摘录和诗单。服务器能读取 JSON 快照，请使用可信的 WebDAV 账户。诗包和密钥仅存本机。</string>
+    <string name="webdav_intro">通过 WebDAV 合并收藏、摘录和诗单。服务器能读取 JSON 快照，请使用可信的服务。诗包和密钥仅存本机。</string>
+    <string name="webdav_destination_required">请先填写完整的 HTTPS 或 HTTP 地址和账号。地址中不能包含登录信息、查询参数或片段，账号中不能含冒号。</string>
+    <string name="webdav_http_warning">HTTP 不加密。测试连接或同步时，网络中的其他人可能读取账号、密码和同步内容。建议使用 HTTPS。</string>
+    <string name="webdav_http_confirm">通过 HTTP 发送密码？</string>
+    <string name="webdav_http_continue">继续使用 HTTP</string>
+    <string name="webdav_save_password">保存密码</string>
     <string name="webdav_server_url">WebDAV 服务器地址</string>
     <string name="webdav_username">账号</string>
     <string name="webdav_password">应用专用密码</string>

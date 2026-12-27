@@ -41,8 +41,8 @@ object WebDavSync {
             .build()
     }
 
-    private fun baseUrl(raw: String): HttpUrl = directServiceUrl(raw)
-        ?: throw WebDavException("Use a direct HTTPS WebDAV URL without credentials or query parameters")
+    private fun baseUrl(raw: String): HttpUrl = directHttpUrl(raw)
+        ?: throw WebDavException("Use a direct HTTP or HTTPS WebDAV URL without credentials, query parameters or fragments")
 
     internal fun buildFolderUrls(serverUrl: String, remotePath: String): List<String> {
         val path = baseUrl(serverUrl).newBuilder()

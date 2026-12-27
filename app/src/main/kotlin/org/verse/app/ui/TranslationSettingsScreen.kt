@@ -364,6 +364,8 @@ internal fun SecretKeyEditor(
     configuredKeys: Set<String>,
     onSave: (key: String, value: String?) -> Unit,
     enabled: Boolean = true,
+    destinationHint: String = stringResource(R.string.secret_destination_required),
+    saveLabel: String = stringResource(R.string.save_key),
 ) {
     val colors = Verse.colors
     val haptics = rememberHaptics()
@@ -381,7 +383,7 @@ internal fun SecretKeyEditor(
         }
         if (binding.key == null) {
             Text(
-                text = stringResource(R.string.secret_destination_required),
+                text = destinationHint,
                 style = VerseType.footnote,
                 color = colors.secondaryLabel,
             )
@@ -422,7 +424,7 @@ internal fun SecretKeyEditor(
             }
             if (enabled && draft.isNotBlank() && binding.key != null) {
                 PrimaryButton(
-                    text = stringResource(R.string.save_key),
+                    text = saveLabel,
                     icon = VerseIcons.Lock,
                     onClick = {
                         haptics(Haptic.Confirm)

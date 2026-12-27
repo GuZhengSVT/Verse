@@ -12,15 +12,18 @@ internal fun fingerprint(vararg fields: String): String =
 internal val HttpUrl.isLoopback: Boolean get() = host == "localhost" || host == "127.0.0.1"
 
 /** Use this parser both to bind the credential and to build the actual request. */
-internal fun directServiceUrl(raw: String, allowLocal: Boolean = false): HttpUrl? {
+internal fun directHttpUrl(raw: String): HttpUrl? {
     val text = raw.trim()
     if (text.any { it.isISOControl() || it == '\\' } || "://" !in text) return null
     val authority = text.substringAfter("://").substringBefore('/')
     if (authority.isBlank() || '@' in authority) return null
     val url = text.toHttpUrlOrNull() ?: return null
     if (url.username.isNotEmpty() || url.password.isNotEmpty() || url.query != null || url.fragment != null) return null
-    return url.takeIf { it.isHttps || (allowLocal && it.isLoopback) }
+    return url
 }
+
+internal fun directServiceUrl(raw: String, allowLocal: Boolean = false): HttpUrl? =
+    directHttpUrl(raw)?.takeIf { it.isHttps || (allowLocal && it.isLoopback) }
 
 private fun translationUrl(raw: String, suffix: String): HttpUrl? {
     val base = directServiceUrl(raw, allowLocal = true)?.toString()?.trimEnd('/') ?: return null
@@ -39,7 +42,7 @@ internal data class CredentialBinding(val slot: String, val key: String? = slot)
 
     companion object {
         fun scoped(slot: String, endpoint: HttpUrl?, account: String = ""): CredentialBinding {
-            val key = endpoint?.takeIf { it.isHttps }?.let {
+            val key = endpoint?.takeIf { it.isHttps || slot == CredentialKey.WEBDAV_PASSWORD }?.let {
                 slot + "@" + fingerprint(it.toString().trimEnd('/'), account)
             }
             return CredentialBinding(slot, key)
@@ -68,6 +71,6 @@ internal const val YOUDAO_URL = "https://openapi.youdao.com/api"
 internal val WebDavConfig.credential: CredentialBinding
     get() = CredentialBinding.scoped(
         CredentialKey.WEBDAV_PASSWORD,
-        directServiceUrl(serverUrl)?.takeIf { username.isNotBlank() && ':' !in username && username.none(Char::isISOControl) },
+        directHttpUrl(serverUrl)?.takeIf { username.isNotBlank() && ':' !in username && username.none(Char::isISOControl) },
         username.trim(),
     )

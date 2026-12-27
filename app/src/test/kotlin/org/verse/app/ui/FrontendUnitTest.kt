@@ -17,7 +17,9 @@ import org.verse.app.PromptStyle
 import org.verse.app.SecureCredentialStore
 import org.verse.app.TranslationConfig
 import org.verse.app.TranslationEngine
+import org.verse.app.WebDavConfig
 import org.verse.app.WebDavSync
+import org.verse.app.credential
 import org.verse.app.compactCouplet
 import org.verse.app.chatCredential
 import org.verse.app.cleanStaleImportSandbox
@@ -304,6 +306,24 @@ class FrontendUnitTest {
             ),
             WebDavSync.buildFolderUrls("https://dav.jianguoyun.com/dav", "/VerseApp/backups"),
         )
+    }
+
+    @Test
+    fun webDavHttpPasswordIsScopedToTheExactDestination() {
+        val url = "http://192.0.2.1:5244/dav/disk"
+        val config = WebDavConfig(url, "reader")
+        val key = requireNotNull(config.credential.key)
+        assertEquals(key, config.copy(serverUrl = "$url/").credential.key)
+        assertNotEquals(key, config.copy(username = "another").credential.key)
+        assertNotEquals(key, config.copy(serverUrl = url.replace("http:", "https:")).credential.key)
+        assertNotEquals(key, config.copy(serverUrl = "$url/other").credential.key)
+        assertNull(config.copy(username = "").credential.key)
+        assertNull(config.copy(username = "bad:name").credential.key)
+        for (invalid in listOf("http://user:pass@example.org", "$url?key=value", "$url#id", "ftp://example.org")) {
+            assertNull(config.copy(serverUrl = invalid).credential.key)
+        }
+        assertEquals("$url/VerseApp/backups/verse-personal-v1.json", WebDavSync.buildFileUrl(url, config.remotePath))
+        assertNull(TranslationConfig(openAiBaseUrl = url).chatCredential.key)
     }
 
     @Test

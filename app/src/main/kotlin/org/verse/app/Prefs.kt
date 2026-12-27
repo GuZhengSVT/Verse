@@ -175,7 +175,7 @@ class PrefStore(context: Context) {
             putString("trans.prompt.literal", p.translation.promptLiteral)
             putString("trans.prompt.poetic", p.translation.promptPoetic)
             putString("trans.prompt.vernacular", p.translation.promptVernacular)
-            putString("webdav.url", directServiceUrl(p.webDav.serverUrl)?.toString().orEmpty())
+            putString("webdav.url", directHttpUrl(p.webDav.serverUrl)?.toString().orEmpty())
             putString("webdav.user", p.webDav.username)
             putString("webdav.path", p.webDav.remotePath)
             putLong("webdav.last_sync", p.webDav.lastSyncedAt)

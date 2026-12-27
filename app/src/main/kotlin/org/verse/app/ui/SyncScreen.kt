@@ -19,10 +19,16 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -33,6 +39,7 @@ import androidx.compose.ui.unit.dp
 import org.verse.app.R
 import org.verse.app.WebDavConfig
 import org.verse.app.credential
+import org.verse.app.directHttpUrl
 
 /**
  * Decentralized WebDAV sync & local offline JSON snapshot backup screen (PLAN §4.4).
@@ -57,6 +64,31 @@ fun SyncScreen(
     val bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     val binding = config.credential
     val canSync = binding.isSaved(configuredKeys) && !syncing
+    val usesHttp = directHttpUrl(config.serverUrl)?.isHttps == false
+    var httpConfirmed by remember(binding) { mutableStateOf(false) }
+    var pendingAction by remember(binding) { mutableStateOf<(() -> Unit)?>(null) }
+
+    fun runWebDav(action: () -> Unit) {
+        if (usesHttp && !httpConfirmed) pendingAction = action else action()
+    }
+
+    if (pendingAction != null && canSync) {
+        AlertDialog(
+            onDismissRequest = { pendingAction = null },
+            title = { Text(stringResource(R.string.webdav_http_confirm)) },
+            text = { Text(stringResource(R.string.webdav_http_warning)) },
+            confirmButton = {
+                TextButton(onClick = {
+                    httpConfirmed = true
+                    pendingAction?.invoke()
+                    pendingAction = null
+                }) { Text(stringResource(R.string.webdav_http_continue), color = colors.destructive) }
+            },
+            dismissButton = {
+                TextButton(onClick = { pendingAction = null }) { Text(stringResource(R.string.cancel)) }
+            },
+        )
+    }
 
     Column(Modifier.fillMaxSize().background(colors.background)) {
         Row(
@@ -124,11 +156,20 @@ fun SyncScreen(
                         shape = GroupShape,
                         modifier = Modifier.fillMaxWidth(),
                     )
+                    if (usesHttp) {
+                        Text(
+                            stringResource(R.string.webdav_http_warning),
+                            style = VerseType.footnote,
+                            color = colors.destructive,
+                        )
+                    }
                     SecretKeyEditor(
                         label = stringResource(R.string.webdav_password),
                         binding = binding,
                         configuredKeys = configuredKeys,
                         onSave = onSavePassword,
+                        destinationHint = stringResource(R.string.webdav_destination_required),
+                        saveLabel = stringResource(R.string.webdav_save_password),
                         enabled = !syncing,
                     )
                     OutlinedTextField(
@@ -169,7 +210,7 @@ fun SyncScreen(
                             onClick = {
                                 if (!canSync) return@SecondaryButton
                                 haptics(Haptic.Tick)
-                                onTestConnection()
+                                runWebDav(onTestConnection)
                             },
                         )
                         PrimaryButton(
@@ -179,7 +220,7 @@ fun SyncScreen(
                             onClick = {
                                 if (!canSync) return@PrimaryButton
                                 haptics(Haptic.Confirm)
-                                onSyncNow()
+                                runWebDav(onSyncNow)
                             },
                         )
                     }

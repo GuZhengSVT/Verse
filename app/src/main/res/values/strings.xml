@@ -360,7 +360,12 @@
     <string name="webdav_configured_short">WebDAV</string>
     <string name="local_only_short">Local</string>
     <string name="webdav_section">Decentralized WebDAV Sync</string>
-    <string name="webdav_intro">Sync favorites, excerpts, and anthologies over HTTPS. Use a trusted WebDAV account because the server can read the JSON snapshot. Poem packs and keys stay on this device.</string>
+    <string name="webdav_intro">Sync favorites, excerpts, and anthologies with WebDAV. Use a trusted server because it can read the JSON snapshot. Poem packs and keys stay on this device.</string>
+    <string name="webdav_destination_required">Enter a full HTTPS or HTTP URL and a username without colons. Omit login details, query parameters and fragments from the URL.</string>
+    <string name="webdav_http_warning">HTTP is unencrypted. Others on the network could read your username, password and synced data when you connect or sync. Use HTTPS if available.</string>
+    <string name="webdav_http_confirm">Send your password over HTTP?</string>
+    <string name="webdav_http_continue">Continue with HTTP</string>
+    <string name="webdav_save_password">Save password</string>
     <string name="webdav_server_url">WebDAV Server URL</string>
     <string name="webdav_username">Username</string>
     <string name="webdav_password">App Password</string>
